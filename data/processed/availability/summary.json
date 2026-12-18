@@ -1,0 +1,283 @@
+{
+  "stats": {
+    "archive_entries_read": 4738,
+    "archive_entries_unknown_date": 16,
+    "archive_files": 56,
+    "archive_stints": 4722,
+    "archive_streaming_again": 2007,
+    "catalog_files": 3,
+    "catalog_netflix_movies": 88,
+    "catalog_titles": 130,
+    "dropped_not_a_film": 466,
+    "films": 2991,
+    "matched_to_imdb": 3007,
+    "netflix_titles": 4189,
+    "periods": 3620,
+    "periods_merged_by_coalesce": 18,
+    "periods_still_available": 70,
+    "unmatched": 716
+  },
+  "coverage": {
+    "archive": {
+      "01-24": {
+        "titles": 182,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "02-24": {
+        "titles": 84,
+        "pages": [
+          1
+        ]
+      },
+      "03-24": {
+        "titles": 97,
+        "pages": [
+          1
+        ]
+      },
+      "04-24": {
+        "titles": 130,
+        "pages": [
+          1
+        ]
+      },
+      "05-24": {
+        "titles": 118,
+        "pages": [
+          1
+        ]
+      },
+      "06-24": {
+        "titles": 107,
+        "pages": [
+          1
+        ]
+      },
+      "07-24": {
+        "titles": 129,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "08-24": {
+        "titles": 99,
+        "pages": [
+          1
+        ]
+      },
+      "09-24": {
+        "titles": 101,
+        "pages": [
+          1
+        ]
+      },
+      "10-24": {
+        "titles": 112,
+        "pages": [
+          1
+        ]
+      },
+      "11-24": {
+        "titles": 119,
+        "pages": [
+          1
+        ]
+      },
+      "12-24": {
+        "titles": 147,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "01-25": {
+        "titles": 242,
+        "pages": [
+          1,
+          2,
+          3
+        ]
+      },
+      "02-25": {
+        "titles": 80,
+        "pages": [
+          1
+        ]
+      },
+      "03-25": {
+        "titles": 79,
+        "pages": [
+          1
+        ]
+      },
+      "04-25": {
+        "titles": 165,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "05-25": {
+        "titles": 116,
+        "pages": [
+          1
+        ]
+      },
+      "06-25": {
+        "titles": 96,
+        "pages": [
+          1
+        ]
+      },
+      "07-25": {
+        "titles": 150,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "08-25": {
+        "titles": 165,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "09-25": {
+        "titles": 158,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "10-25": {
+        "titles": 141,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "11-25": {
+        "titles": 138,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "12-25": {
+        "titles": 147,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "01-26": {
+        "titles": 220,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "02-26": {
+        "titles": 114,
+        "pages": [
+          1
+        ]
+      },
+      "03-26": {
+        "titles": 123,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "04-26": {
+        "titles": 139,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "05-26": {
+        "titles": 110,
+        "pages": [
+          1
+        ]
+      },
+      "06-26": {
+        "titles": 135,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "07-26": {
+        "titles": 111,
+        "pages": [
+          1
+        ]
+      },
+      "08-26": {
+        "titles": 135,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "09-26": {
+        "titles": 150,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "10-26": {
+        "titles": 163,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "11-26": {
+        "titles": 139,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "12-26": {
+        "titles": 107,
+        "pages": [
+          1
+        ]
+      }
+    },
+    "catalog": {
+      "snapshot": "2026-12-19",
+      "pages": {
+        "all #0-9": {
+          "titles": 130,
+          "pages": [
+            1,
+            2
+          ]
+        },
+        "movies #0-9": {
+          "titles": 88,
+          "pages": [
+            1
+          ]
+        }
+      }
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "archive 04-24: missing page(s) [2] (130 titles removed that month)",
+    "catalog: no pages for A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z"
+  ]
+}
