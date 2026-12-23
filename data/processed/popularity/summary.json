@@ -1,0 +1,26 @@
+{
+  "country": "US",
+  "category": "Films",
+  "requested_week_end_from": "2024-01-01",
+  "requested_week_end_to": "2026-12-20",
+  "first_week": "2024-01-07",
+  "last_week": "2026-12-20",
+  "weeks": 155,
+  "raw_observations": 1550,
+  "distinct_source_titles": 733,
+  "duplicate_rows_removed": 0,
+  "matched_observations": 1344,
+  "rejected_observations": 206,
+  "match_methods": {
+    "unique_title": 991,
+    "vote_dominance_heuristic": 353
+  },
+  "rejection_reasons": {
+    "no_imdb_film_match": 60,
+    "ambiguous_imdb_title": 146
+  },
+  "films": 626,
+  "periods": 1220,
+  "periods_merged": 124,
+  "source": "us_films_2024_2026.tsv"
+}

@@ -1,0 +1,207 @@
+week,rank,show_title,reason,candidate_count
+2024-01-14,4,Tyler Perry's The Single Moms Club,no_imdb_film_match,0
+2024-01-14,6,After Everything,ambiguous_imdb_title,2
+2024-01-14,9,Trapped,ambiguous_imdb_title,39
+2024-01-21,9,The Hill,ambiguous_imdb_title,10
+2024-01-21,10,After Everything,ambiguous_imdb_title,2
+2024-01-28,1,The Hill,ambiguous_imdb_title,10
+2024-02-04,6,The Hill,ambiguous_imdb_title,10
+2024-02-11,5,Made in Italy,ambiguous_imdb_title,4
+2024-02-18,2,Players,ambiguous_imdb_title,4
+2024-02-25,1,Mea Culpa,ambiguous_imdb_title,8
+2024-02-25,6,Players,ambiguous_imdb_title,4
+2024-02-25,10,Crossroads,ambiguous_imdb_title,38
+2024-03-03,1,Mea Culpa,ambiguous_imdb_title,8
+2024-03-17,3,Alone,ambiguous_imdb_title,45
+2024-03-24,5,Shirley,ambiguous_imdb_title,5
+2024-03-24,6,Cat & Dog,no_imdb_film_match,0
+2024-03-24,7,On the Line,ambiguous_imdb_title,14
+2024-03-31,2,On the Line,ambiguous_imdb_title,14
+2024-03-31,8,Shirley,ambiguous_imdb_title,5
+2024-04-21,2,Anna,ambiguous_imdb_title,39
+2024-04-28,8,Anna,ambiguous_imdb_title,39
+2024-05-05,9,Mortal Kombat,ambiguous_imdb_title,2
+2024-05-19,10,The Courier,ambiguous_imdb_title,8
+2024-06-09,4,Home,ambiguous_imdb_title,55
+2024-06-16,4,Home,ambiguous_imdb_title,55
+2024-06-23,3,Home,ambiguous_imdb_title,55
+2024-06-30,4,Home,ambiguous_imdb_title,55
+2024-08-11,5,Dr. Seuss' The Cat in the Hat,no_imdb_film_match,0
+2024-08-11,9,Dr. Seuss' The Lorax,no_imdb_film_match,0
+2024-08-18,5,Dr. Seuss' The Lorax,no_imdb_film_match,0
+2024-08-25,3,Untold: The Murder of Air McNair,no_imdb_film_match,0
+2024-08-25,5,Incoming,ambiguous_imdb_title,3
+2024-09-01,2,Incoming,ambiguous_imdb_title,3
+2024-09-01,5,Untold: Sign Stealer,no_imdb_film_match,0
+2024-09-01,6,Untold: The Murder of Air McNair,no_imdb_film_match,0
+2024-09-15,3,Into the Fire: The Lost Daughter,no_imdb_film_match,0
+2024-09-22,3,Into the Fire: The Lost Daughter,no_imdb_film_match,0
+2024-09-29,9,Into the Fire: The Lost Daughter,no_imdb_film_match,0
+2024-10-06,5,The Mechanic,ambiguous_imdb_title,3
+2024-10-06,9,Robin Hood,ambiguous_imdb_title,12
+2024-10-06,10,Halloween,ambiguous_imdb_title,7
+2024-10-13,7,Trouble,ambiguous_imdb_title,13
+2024-10-20,10,Scream,ambiguous_imdb_title,9
+2024-10-27,3,Don't Move,ambiguous_imdb_title,2
+2024-11-03,1,Don't Move,ambiguous_imdb_title,2
+2024-11-03,4,Martha,ambiguous_imdb_title,13
+2024-11-10,4,Martha,ambiguous_imdb_title,13
+2024-11-10,7,Don't Move,ambiguous_imdb_title,2
+2024-11-10,9,Let Go,ambiguous_imdb_title,4
+2024-11-17,10,Martha,ambiguous_imdb_title,13
+2024-11-24,7,Spellbound,ambiguous_imdb_title,16
+2024-12-01,2,Spellbound,ambiguous_imdb_title,16
+2024-12-08,9,Midway,ambiguous_imdb_title,3
+2024-12-15,7,The Star,ambiguous_imdb_title,7
+2024-12-22,10,The Star,ambiguous_imdb_title,7
+2025-02-02,8,Renegades,ambiguous_imdb_title,5
+2025-02-09,4,Renegades,ambiguous_imdb_title,5
+2025-02-09,5,Fallen,ambiguous_imdb_title,10
+2025-02-16,1,Aftermath,ambiguous_imdb_title,23
+2025-02-23,4,Aftermath,ambiguous_imdb_title,23
+2025-03-02,3,Counterattack,ambiguous_imdb_title,2
+2025-03-09,5,Counterattack,ambiguous_imdb_title,2
+2025-03-23,1,Den of Thieves 2: Pantera,no_imdb_film_match,0
+2025-03-30,2,Den of Thieves 2: Pantera,no_imdb_film_match,0
+2025-04-06,7,Den of Thieves 2: Pantera,no_imdb_film_match,0
+2025-04-13,10,Den of Thieves 2: Pantera,no_imdb_film_match,0
+2025-04-27,1,Havoc,ambiguous_imdb_title,5
+2025-05-04,2,Havoc,ambiguous_imdb_title,5
+2025-05-04,8,Sisters,ambiguous_imdb_title,25
+2025-05-11,5,Home,ambiguous_imdb_title,55
+2025-05-18,4,Home,ambiguous_imdb_title,55
+2025-05-18,6,Untold: The Liver King,no_imdb_film_match,0
+2025-05-18,9,Bad Influence,ambiguous_imdb_title,5
+2025-05-25,1,Untold: The Fall of Favre,no_imdb_film_match,0
+2025-05-25,7,Home,ambiguous_imdb_title,55
+2025-06-01,8,Home,ambiguous_imdb_title,55
+2025-06-01,9,Untold: The Fall of Favre,no_imdb_film_match,0
+2025-06-01,10,Havoc,ambiguous_imdb_title,5
+2025-06-08,9,K.O.,ambiguous_imdb_title,5
+2025-06-15,3,Titan: The OceanGate Submersible Disaster,no_imdb_film_match,0
+2025-06-15,7,K.O.,ambiguous_imdb_title,5
+2025-06-22,7,Titan: The OceanGate Submersible Disaster,no_imdb_film_match,0
+2025-07-06,10,The Hitman's Wife's Bodyguard,no_imdb_film_match,0
+2025-07-13,5,Penguins of Madagascar: The Movie,no_imdb_film_match,0
+2025-07-13,7,Brick,ambiguous_imdb_title,3
+2025-07-20,5,Brick,ambiguous_imdb_title,3
+2025-07-20,7,Penguins of Madagascar: The Movie,no_imdb_film_match,0
+2025-08-03,5,Trainwreck: Storm Area 51,no_imdb_film_match,0
+2025-08-10,6,Kandahar,ambiguous_imdb_title,3
+2025-08-17,2,Kandahar,ambiguous_imdb_title,3
+2025-09-14,3,aka Charlie Sheen,no_imdb_film_match,0
+2025-09-21,4,aka Charlie Sheen,no_imdb_film_match,0
+2025-09-21,6,Moving On,ambiguous_imdb_title,12
+2025-10-05,7,Alice,ambiguous_imdb_title,16
+2025-10-12,10,Maze Runner: Death Cure,no_imdb_film_match,0
+2025-10-19,10,I Know What You Did Last Summer,ambiguous_imdb_title,3
+2025-10-26,5,I Know What You Did Last Summer,ambiguous_imdb_title,3
+2025-11-09,1,Frankenstein,ambiguous_imdb_title,11
+2025-11-09,8,Tyler Perry's A Madea Christmas,no_imdb_film_match,0
+2025-11-16,1,Frankenstein,ambiguous_imdb_title,11
+2025-11-16,7,In Your Dreams,ambiguous_imdb_title,8
+2025-11-16,10,Tyler Perry's A Madea Christmas,no_imdb_film_match,0
+2025-11-23,2,In Your Dreams,ambiguous_imdb_title,8
+2025-11-23,6,Selena y Los Dinos: A Family’s Legacy,no_imdb_film_match,0
+2025-11-23,9,Frankenstein,ambiguous_imdb_title,11
+2025-11-30,5,In Your Dreams,ambiguous_imdb_title,8
+2025-11-30,10,Frankenstein,ambiguous_imdb_title,11
+2025-12-07,1,Troll 2,ambiguous_imdb_title,3
+2025-12-07,9,In Your Dreams,ambiguous_imdb_title,8
+2025-12-14,1,Wake Up Dead Man: A Knives Out Mystery,no_imdb_film_match,0
+2025-12-14,4,The Covenant,ambiguous_imdb_title,6
+2025-12-14,9,Dr. Seuss' The Cat in the Hat,no_imdb_film_match,0
+2025-12-21,1,Wake Up Dead Man: A Knives Out Mystery,no_imdb_film_match,0
+2025-12-28,3,Wake Up Dead Man: A Knives Out Mystery,no_imdb_film_match,0
+2025-12-28,9,Eden,ambiguous_imdb_title,23
+2026-01-04,5,Wake Up Dead Man: A Knives Out Mystery,no_imdb_film_match,0
+2026-02-15,2,How to Train Your Dragon,ambiguous_imdb_title,2
+2026-02-15,5,Overboard (2018),no_imdb_film_match,0
+2026-02-22,4,How to Train Your Dragon,ambiguous_imdb_title,2
+2026-02-22,5,The Addams Family,ambiguous_imdb_title,2
+2026-03-01,5,The Addams Family,ambiguous_imdb_title,2
+2026-03-01,7,Mission: Impossible - Dead Reckoning,no_imdb_film_match,0
+2026-03-08,1,War Machine,ambiguous_imdb_title,3
+2026-03-15,1,War Machine,ambiguous_imdb_title,3
+2026-03-22,4,War Machine,ambiguous_imdb_title,3
+2026-03-29,1,Anaconda,ambiguous_imdb_title,4
+2026-03-29,5,War Machine,ambiguous_imdb_title,3
+2026-04-05,1,Anaconda,ambiguous_imdb_title,4
+2026-04-05,2,Untold: The Death & Life of Lamar Odom,no_imdb_film_match,0
+2026-04-12,4,Beast (English),no_imdb_film_match,0
+2026-04-12,5,Anaconda,ambiguous_imdb_title,4
+2026-04-12,10,Untold: The Death & Life of Lamar Odom,no_imdb_film_match,0
+2026-04-19,2,Roommates,ambiguous_imdb_title,21
+2026-04-19,8,180,ambiguous_imdb_title,5
+2026-04-19,9,Untold: Jail Blazers,no_imdb_film_match,0
+2026-04-26,2,Roommates,ambiguous_imdb_title,21
+2026-04-26,3,Untold: The Shooting at Hawthorne Hill,no_imdb_film_match,0
+2026-04-26,4,180,ambiguous_imdb_title,5
+2026-05-03,3,Roommates,ambiguous_imdb_title,21
+2026-05-10,5,Mother's Day,ambiguous_imdb_title,14
+2026-05-10,6,Home,ambiguous_imdb_title,55
+2026-05-17,1,Goat,ambiguous_imdb_title,4
+2026-05-17,3,The Crash,ambiguous_imdb_title,6
+2026-05-17,5,Mother's Day,ambiguous_imdb_title,14
+2026-05-17,8,Home,ambiguous_imdb_title,55
+2026-05-24,1,The Crash,ambiguous_imdb_title,6
+2026-05-24,2,Goat,ambiguous_imdb_title,4
+2026-05-24,9,Cleaner,ambiguous_imdb_title,4
+2026-05-31,1,The Crash,ambiguous_imdb_title,6
+2026-05-31,2,Cleaner,ambiguous_imdb_title,4
+2026-05-31,3,Goat,ambiguous_imdb_title,4
+2026-06-07,1,Office Romance,ambiguous_imdb_title,2
+2026-06-07,2,Goat,ambiguous_imdb_title,4
+2026-06-07,3,David,ambiguous_imdb_title,21
+2026-06-07,4,The Crash,ambiguous_imdb_title,6
+2026-06-14,2,Office Romance,ambiguous_imdb_title,2
+2026-06-14,6,Goat,ambiguous_imdb_title,4
+2026-06-21,6,Office Romance,ambiguous_imdb_title,2
+2026-06-21,7,Goat,ambiguous_imdb_title,4
+2026-06-28,5,Goat,ambiguous_imdb_title,4
+2026-06-28,8,Office Romance,ambiguous_imdb_title,2
+2026-06-28,9,Home,ambiguous_imdb_title,55
+2026-07-12,1,Shipwrecked: Nightmare at Sea,no_imdb_film_match,0
+2026-07-19,1,Shipwrecked: Nightmare at Sea,no_imdb_film_match,0
+2026-07-19,3,Desire,ambiguous_imdb_title,40
+2026-07-19,6,Nothing to Lose,ambiguous_imdb_title,10
+2026-07-19,8,The Hunger Games: The Ballad of Songbirds and Snakes,no_imdb_film_match,0
+2026-07-26,7,Desire,ambiguous_imdb_title,40
+2026-08-02,6,"Terry McMillan Presents: His, Hers & Ours",no_imdb_film_match,0
+2026-08-02,7,The Debt Collector,ambiguous_imdb_title,4
+2026-08-09,5,"Terry McMillan Presents: His, Hers & Ours",no_imdb_film_match,0
+2026-08-30,1,Grand Theft Auto VI: An Extended Look,no_imdb_film_match,0
+2026-08-30,5,Untold: The Testimony of Vince Young,no_imdb_film_match,0
+2026-09-06,6,Untold Raygun: Breaking Badly,no_imdb_film_match,0
+2026-09-13,6,Untold Mr. T: I Pity The Fool,no_imdb_film_match,0
+2026-09-20,7,Best of the Best,ambiguous_imdb_title,5
+2026-09-27,4,Best of the Best,ambiguous_imdb_title,5
+2026-09-27,5,The Breadwinner,ambiguous_imdb_title,4
+2026-10-04,4,The Breadwinner,ambiguous_imdb_title,4
+2026-10-04,9,Demon Slayer: Kimetsu no Yaiba Infinity Castle I,no_imdb_film_match,0
+2026-10-11,5,Ice Age 5: Collision Course,no_imdb_film_match,0
+2026-10-11,6,The Breadwinner,ambiguous_imdb_title,4
+2026-10-11,9,Ice Age 2: The Meltdown,no_imdb_film_match,0
+2026-10-11,10,Ice Age 4: Continental Drift,no_imdb_film_match,0
+2026-10-18,4,Sacrifice,ambiguous_imdb_title,28
+2026-10-18,5,The Breadwinner,ambiguous_imdb_title,4
+2026-10-18,8,Ice Age 5: Collision Course,no_imdb_film_match,0
+2026-10-25,4,Hot Wheels Let's Race: Attack of the T-Rex,no_imdb_film_match,0
+2026-10-25,5,Sacrifice,ambiguous_imdb_title,28
+2026-10-25,9,The Breadwinner,ambiguous_imdb_title,4
+2026-11-01,4,Collision Course,ambiguous_imdb_title,7
+2026-11-01,6,Champions,ambiguous_imdb_title,10
+2026-11-08,5,Collision Course,ambiguous_imdb_title,7
+2026-11-08,7,The Mummy,ambiguous_imdb_title,8
+2026-11-08,10,Champions,ambiguous_imdb_title,10
+2026-11-15,3,Heartland,ambiguous_imdb_title,6
+2026-11-15,8,Never Surrender,ambiguous_imdb_title,3
+2026-11-15,10,The Christmas Switch,ambiguous_imdb_title,2
+2026-11-22,3,Heartland,ambiguous_imdb_title,6
+2026-11-22,8,Never Surrender,ambiguous_imdb_title,3
+2026-11-22,10,The Christmas Switch,ambiguous_imdb_title,2
+2026-12-06,3,Dr. Seuss' The Grinch,no_imdb_film_match,0
+2026-12-06,6,The Kitchen,ambiguous_imdb_title,8
+2026-12-13,1,Dr. Seuss' The Grinch,no_imdb_film_match,0
+2026-12-13,8,The Kitchen,ambiguous_imdb_title,8
+2026-12-20,1,Dr. Seuss' The Grinch,no_imdb_film_match,0

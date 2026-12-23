@@ -1,0 +1,21 @@
+{
+  "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv",
+  "download_date": "2026-12-23",
+  "country_iso2": "US",
+  "category": "Films",
+  "week_end_min": "2024-01-07",
+  "week_end_max": "2026-12-20",
+  "rows": 1550,
+  "weeks": 155,
+  "source_file_sha256": "368d088e69e8f55888aa7f038bec0935bd39573fc4caff64744f317703ce5c28",
+  "title.basics.tsv.gz": {
+    "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+    "download_date": "2026-12-23",
+    "sha256": "5005e75b17bcb99666ea44ca507d155377cdddd72349a59e29b8476a4d931b56"
+  },
+  "title.ratings.tsv.gz": {
+    "url": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "download_date": "2026-12-23",
+    "sha256": "522e7c564dca68cc1a88e36f4ee3ca0dccfeebef882d0c6f6ce8abfaa5f93eca"
+  }
+}

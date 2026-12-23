@@ -1,0 +1,734 @@
+show_title,movie_id,imdb_title,release_year,method,candidate_count
+10 Things I Hate About You,tt0147800,10 Things I Hate About You,1999,unique_title,1
+180,,,,ambiguous_imdb_title,5
+2 Guns,tt1272878,2 Guns,2013,unique_title,1
+27 Dresses,tt0988595,27 Dresses,2008,unique_title,1
+28 Years Later,tt10548174,28 Years Later,2025,unique_title,1
+28 Years Later: The Bone Temple,tt32141377,28 Years Later: The Bone Temple,2026,unique_title,1
+300: Rise of an Empire,tt1253863,300: Rise of an Empire,2014,unique_title,1
+3:10 to Yuma,tt0381849,3:10 to Yuma,2007,vote_dominance_heuristic,2
+5lbs of Pressure,tt1524515,5lbs of Pressure,2024,unique_title,1
+72 HOURS,tt36304003,72 Hours,2026,vote_dominance_heuristic,7
+9 to 5,tt0080319,9 to 5,1980,unique_title,1
+A Child of My Own,tt33565722,A Child of My Own,2026,unique_title,1
+A Cowboy Christmas Romance,tt29521467,A Cowboy Christmas Romance,2023,unique_title,1
+A Deadly Affair: The Pamela Smart Story,tt51547873,A Deadly Affair: The Pamela Smart Story,2026,unique_title,1
+A Deadly American Marriage,tt36592065,A Deadly American Marriage,2025,unique_title,1
+A Dog's Perfect Christmas,tt38515310,A Dog's Perfect Christmas,2026,unique_title,1
+A Dog's Way Home,tt7616798,A Dog's Way Home,2019,unique_title,1
+A Family Affair,tt21051906,A Family Affair,2024,vote_dominance_heuristic,11
+A Father's Miracle,tt29466658,A Father's Miracle,2025,unique_title,1
+A HOUSE OF DYNAMITE,tt32376165,A House of Dynamite,2025,unique_title,1
+A Line of Fire,tt33712667,A Line of Fire,2025,unique_title,1
+A Madea Homecoming,tt14813966,Tyler Perry's A Madea Homecoming,2022,unique_title,1
+A Merry Little Ex-Mas,tt34992378,A Merry Little Ex-Mas,2025,unique_title,1
+A Million Ways to Die in the West,tt2557490,A Million Ways to Die in the West,2014,unique_title,1
+A Quiet Place: Day One,tt13433802,A Quiet Place: Day One,2024,unique_title,1
+A Simple Favor,tt7040874,A Simple Favor,2018,unique_title,1
+A Toxic Love Story,tt43619305,A Toxic Love Story,2026,unique_title,1
+A Widow's Game,tt33474172,A Widow's Game,2025,unique_title,1
+Abandoned Man,tt34691776,Abandoned Man,2025,unique_title,1
+About My Father,tt8373206,About My Father,2023,vote_dominance_heuristic,2
+Ad Vitam,tt32138452,Ad Vitam,2025,vote_dominance_heuristic,2
+Afraid,tt24577462,Afraid,2024,vote_dominance_heuristic,2
+After Everything,,,,ambiguous_imdb_title,2
+After the Sunset,tt0367479,After the Sunset,2004,unique_title,1
+Aftermath,,,,ambiguous_imdb_title,23
+Aileen: Queen of the Serial Killers,tt38457052,Aileen: Queen of the Serial Killers,2025,unique_title,1
+Air Force Elite: Thunderbirds,tt35628532,Air Force Elite: Thunderbirds,2025,unique_title,1
+Alice,,,,ambiguous_imdb_title,16
+All for Christmas,tt39201392,All for Christmas,2026,unique_title,1
+All the Money in the World,tt5294550,All the Money in the World,2017,unique_title,1
+Almost Cops,tt27675583,Almost Cops,2025,unique_title,1
+Aloha,tt1243974,Aloha,2015,vote_dominance_heuristic,6
+Alone,,,,ambiguous_imdb_title,45
+Alpha,tt4244998,Alpha,2018,vote_dominance_heuristic,11
+Ambulance,tt4998632,Ambulance,2022,vote_dominance_heuristic,4
+American Assassin,tt1961175,American Assassin,2017,vote_dominance_heuristic,2
+American Gangster,tt0765429,American Gangster,2007,unique_title,1
+American Sniper,tt2179136,American Sniper,2014,unique_title,1
+Amish Stud: The Eli Weaver Story,tt28997100,Amish Stud: The Eli Weaver Story,2023,unique_title,1
+An Unexpected Valentine,tt35304903,An Unexpected Valentine,2025,unique_title,1
+Anaconda,,,,ambiguous_imdb_title,4
+And So It Goes,tt2465146,And So It Goes,2014,unique_title,1
+Animals,tt31049299,Animals,2026,vote_dominance_heuristic,16
+Anna,,,,ambiguous_imdb_title,39
+Anyone But You,tt26047818,Anyone But You,2023,unique_title,1
+Apex,tt16431404,Apex,2026,vote_dominance_heuristic,3
+Aquaman,tt1477834,Aquaman,2018,vote_dominance_heuristic,2
+Aquaman and the Lost Kingdom,tt9663764,Aquaman and the Lost Kingdom,2023,unique_title,1
+Arthur the King,tt10720352,Arthur the King,2024,vote_dominance_heuristic,2
+Atlas,tt14856980,Atlas,2024,vote_dominance_heuristic,10
+Baby Driver,tt3890160,Baby Driver,2017,unique_title,1
+Back in Action,tt21191806,Back in Action,2025,vote_dominance_heuristic,2
+Bad Boys: Ride or Die,tt4919268,Bad Boys: Ride or Die,2024,unique_title,1
+Bad Day,tt37593192,Bad Day,2026,vote_dominance_heuristic,3
+Bad Influence,,,,ambiguous_imdb_title,5
+Barbarian,tt15791034,Barbarian,2022,vote_dominance_heuristic,2
+Barbie,tt1517268,Barbie,2023,vote_dominance_heuristic,3
+Beast (English),,,,no_imdb_film_match,0
+Bee Movie,tt0389790,Bee Movie,2007,unique_title,1
+Beetlejuice Beetlejuice,tt2049403,Beetlejuice Beetlejuice,2024,unique_title,1
+Being Eddie,tt35627915,Being Eddie,2025,unique_title,1
+Best of the Best,,,,ambiguous_imdb_title,5
+Beverly Hills Cop: Axel F,tt3083016,Beverly Hills Cop: Axel F,2024,unique_title,1
+Black Adam,tt6443346,Black Adam,2022,unique_title,1
+Black Mass,tt1355683,Black Mass,2015,vote_dominance_heuristic,2
+Black and Blue,tt7390646,Black and Blue,2019,vote_dominance_heuristic,9
+Blended,tt1086772,Blended,2014,unique_title,1
+Blood and Bone,tt0346631,Blood and Bone,2009,unique_title,1
+Blue Beetle,tt9362930,Blue Beetle,2023,unique_title,1
+Bogotá: City of the Lost,tt22507374,Bogota: City of the Lost,2024,unique_title,1
+Brick,,,,ambiguous_imdb_title,3
+Broke,tt35048826,Broke,2025,vote_dominance_heuristic,11
+Bugonia,tt12300742,Bugonia,2025,unique_title,1
+Bullet Train Explosion,tt33452974,Bullet Train Explosion,2025,unique_title,1
+Buy Now: The Shopping Conspiracy,tt34350086,Buy Now! The Shopping Conspiracy,2024,unique_title,1
+Caramelo,tt32549601,Caramelo,2025,unique_title,1
+Carolina Caroline,tt33365126,Carolina Caroline,2025,unique_title,1
+Carry-On,tt21382296,Carry-On,2024,vote_dominance_heuristic,4
+Casper,tt0112642,Casper,1995,unique_title,1
+Cat & Dog,,,,no_imdb_film_match,0
+Caught Stealing,tt1493274,Caught Stealing,2025,unique_title,1
+Champagne Problems,tt33053440,Champagne Problems,2025,unique_title,1
+Champions,,,,ambiguous_imdb_title,10
+Chaos: The Manson Murders,tt35628886,Chaos: The Manson Murders,2025,unique_title,1
+Charlie and the Chocolate Factory,tt0367594,Charlie and the Chocolate Factory,2005,unique_title,1
+Cheaper by the Dozen,tt0349205,Cheaper by the Dozen,2003,vote_dominance_heuristic,3
+Chief of Station,tt21301418,Chief of Station,2024,unique_title,1
+Christmas at the Chalet,tt29007820,Christmas at the Chalet,2023,unique_title,1
+Cleaner,,,,ambiguous_imdb_title,4
+Clifford the Big Red Dog,tt2397461,Clifford the Big Red Dog,2021,unique_title,1
+Clika,tt28334938,Clika,2026,unique_title,1
+Cobweb,tt9100018,Cobweb,2023,vote_dominance_heuristic,2
+Code 8,tt6259380,Code 8,2019,unique_title,1
+Code 8 Part II,tt14764464,Code 8: Part II,2024,unique_title,1
+Collision Course,,,,ambiguous_imdb_title,7
+Colors Of Evil: Black,tt38681832,Colors of Evil: Black,2026,unique_title,1
+Colors of Evil: Red,tt27578157,Colors of Evil: Red,2024,unique_title,1
+Con Mum,tt35955855,Con Mum,2025,unique_title,1
+Contraband,tt1524137,Contraband,2012,vote_dominance_heuristic,6
+Copshop,tt5748448,Copshop,2021,vote_dominance_heuristic,2
+Copycat,tt0112722,Copycat,1995,vote_dominance_heuristic,2
+Counterattack,,,,ambiguous_imdb_title,2
+Crazy Rich Asians,tt3104988,Crazy Rich Asians,2018,unique_title,1
+Creed,tt3076658,Creed,2015,vote_dominance_heuristic,3
+Creed III,tt11145118,Creed III,2023,unique_title,1
+Crossroads,,,,ambiguous_imdb_title,38
+Daddy's Home,tt1528854,Daddy's Home,2015,vote_dominance_heuristic,3
+Daddy's Home 2,tt5657846,Daddy's Home 2,2017,unique_title,1
+Damsel,tt13452446,Damsel,2024,vote_dominance_heuristic,4
+David,,,,ambiguous_imdb_title,21
+Deep Fear,tt14865406,Deep Fear,2023,vote_dominance_heuristic,2
+Deepwater Horizon,tt1860357,Deepwater Horizon,2016,unique_title,1
+Demon Slayer: Kimetsu no Yaiba Infinity Castle I,,,,no_imdb_film_match,0
+Den of Thieves 2: Pantera,,,,no_imdb_film_match,0
+Desire,,,,ambiguous_imdb_title,40
+Despicable Me,tt1323594,Despicable Me,2010,unique_title,1
+Despicable Me 2,tt1690953,Despicable Me 2,2013,unique_title,1
+Despicable Me 3,tt3469046,Despicable Me 3,2017,unique_title,1
+Despicable Me 4,tt7510222,Despicable Me 4,2024,unique_title,1
+Divergent,tt1840309,Divergent,2014,vote_dominance_heuristic,2
+Dog,tt11252248,Dog,2022,vote_dominance_heuristic,9
+Dog Man,tt10954718,Dog Man,2025,vote_dominance_heuristic,2
+Doing Life,tt36429458,Doing Life,2026,vote_dominance_heuristic,2
+Don't Let Go,tt6803212,Don't Let Go,2019,vote_dominance_heuristic,4
+Don't Move,,,,ambiguous_imdb_title,2
+Don't Say Good Luck,tt36590417,Don't Say Good Luck,2026,unique_title,1
+Don't Say a Word,tt0260866,Don't Say a Word,2001,unique_title,1
+Don't Trust the Couple Upstairs,tt38352000,Don't Trust the Couple Upstairs,2026,unique_title,1
+Dr. Seuss' The Cat in the Hat,,,,no_imdb_film_match,0
+Dr. Seuss' The Grinch,,,,no_imdb_film_match,0
+Dr. Seuss' The Lorax,,,,no_imdb_film_match,0
+Draft Day,tt2223990,Draft Day,2014,unique_title,1
+Due Date,tt1231583,Due Date,2010,vote_dominance_heuristic,2
+Dumb Money,tt13957560,Dumb Money,2023,unique_title,1
+Dumb and Dumber To,tt2096672,Dumb and Dumber To,2014,unique_title,1
+Dune: Part Two,tt15239678,Dune: Part Two,2024,unique_title,1
+Dungeons & Dragons: Honor Among Thieves,tt2906216,Dungeons & Dragons: Honor Among Thieves,2023,unique_title,1
+Eden,,,,ambiguous_imdb_title,23
+Edge of Tomorrow,tt1631867,Edge of Tomorrow,2014,vote_dominance_heuristic,2
+Einstein and the Bomb,tt28756876,Einstein and the Bomb,2024,unique_title,1
+Eleanor the Great,tt30268321,Eleanor the Great,2025,unique_title,1
+Elize: Shadows of a Woman,tt37042085,Elize: Shadows of a Woman,2026,unique_title,1
+Elvis,tt3704428,Elvis,2022,vote_dominance_heuristic,4
+Enola Holmes 3,tt32278481,Enola Holmes 3,2026,unique_title,1
+Escape Plan,tt1211956,Escape Plan,2013,unique_title,1
+Escape Plan: The Extractors,tt6772804,Escape Plan: The Extractors,2019,unique_title,1
+Escape Room,tt5886046,Escape Room,2019,vote_dominance_heuristic,3
+Everest,tt2719848,Everest,2015,vote_dominance_heuristic,4
+Evil Dead Rise,tt13345606,Evil Dead Rise,2023,unique_title,1
+Evil Influencer: The Jodi Hildebrandt Story,tt39049795,Evil Influencer: The Jodi Hildebrandt Story,2025,unique_title,1
+Exterritorial,tt30876483,Exterritorial,2025,unique_title,1
+Facing El Chapo,tt39390497,Facing El Chapo,2026,unique_title,1
+Faith in the Flames: The Nichole Jolly Story,tt37360331,Faith in the Flames: The Nichole Jolly Story,2025,unique_title,1
+Fall,tt15325794,Fall,2022,vote_dominance_heuristic,9
+Fall for Me,tt32543884,Fall for Me,2025,unique_title,1
+Fallen,,,,ambiguous_imdb_title,10
+Family Pack,tt29195603,Family Pack,2024,vote_dominance_heuristic,3
+Fast & Furious Presents: Hobbs & Shaw,tt6806448,Fast & Furious Presents: Hobbs & Shaw,2019,unique_title,1
+Fast Charlie,tt6722400,Fast Charlie,2023,unique_title,1
+Faster,tt1433108,Faster,2010,vote_dominance_heuristic,3
+Father Figures,tt1966359,Father Figures,2017,vote_dominance_heuristic,2
+Fear,tt0116287,Fear,1996,vote_dominance_heuristic,19
+Fear Street: Prom Queen,tt31433402,Fear Street: Prom Queen,2025,unique_title,1
+Fifty Shades Freed,tt4477536,Fifty Shades Freed,2018,unique_title,1
+Fifty Shades of Grey,tt2322441,Fifty Shades of Grey,2015,unique_title,1
+Find Me Falling,tt19862722,Find Me Falling,2024,unique_title,1
+Firebreak,tt33474179,Firebreak,2026,vote_dominance_heuristic,2
+Five Nights at Freddy's 2,tt30274401,Five Nights at Freddy's 2,2025,unique_title,1
+Flipped,tt0817177,Flipped,2010,vote_dominance_heuristic,4
+Flowers in the Attic,tt0093036,Flowers in the Attic,1987,unique_title,1
+Focus,tt2381941,Focus,2015,vote_dominance_heuristic,9
+Ford v. Ferrari,tt1950186,Ford v Ferrari,2019,unique_title,1
+Four Brothers,tt0430105,Four Brothers,2005,unique_title,1
+Frankenstein,,,,ambiguous_imdb_title,11
+Freefall: A Reckoning for Boeing,tt32889884,Freefall: A Reckoning for Boeing,2026,unique_title,1
+Freelance,tt15744298,Freelance,2023,vote_dominance_heuristic,7
+Friday,tt0113118,Friday,1995,vote_dominance_heuristic,9
+Fried Green Tomatoes,tt0101921,Fried Green Tomatoes,1991,unique_title,1
+Funny Money: The Dane Cook Story,tt23148884,Funny Money: The Dane Cook Story,2026,unique_title,1
+Furiosa: A Mad Max Saga,tt12037194,Furiosa: A Mad Max Saga,2024,unique_title,1
+Furious 7,tt2820852,Furious 7,2015,unique_title,1
+Fury,tt2713180,Fury,2014,vote_dominance_heuristic,11
+Gabby's Dollhouse: The Movie,tt32214143,Gabby's Dollhouse: The Movie,2025,unique_title,1
+Game Night,tt2704998,Game Night,2018,vote_dominance_heuristic,3
+Gaslit By My Husband: The Morgan Metzer Story,tt32245467,Gaslit by My Husband: The Morgan Metzer Story,2024,unique_title,1
+Geostorm,tt1981128,Geostorm,2017,unique_title,1
+Get Hard,tt2561572,Get Hard,2015,vote_dominance_heuristic,3
+Ghost Rider: Spirit of Vengeance,tt1071875,Ghost Rider: Spirit of Vengeance,2011,unique_title,1
+Ghostbusters: Frozen Empire,tt21235248,Ghostbusters: Frozen Empire,2024,unique_title,1
+Gifted,tt4481414,Gifted,2017,vote_dominance_heuristic,5
+Give Me Some Sugah,tt38884617,Give Me Some Sugah,2026,unique_title,1
+Gladiator II,tt9218128,Gladiator II,2024,unique_title,1
+Glass,tt6823368,Glass,2019,vote_dominance_heuristic,10
+Goat,,,,ambiguous_imdb_title,4
+Gods of Egypt,tt2404233,Gods of Egypt,2016,unique_title,1
+Godzilla Minus One,tt23289160,Godzilla Minus One,2023,unique_title,1
+Godzilla x Kong: The New Empire,tt14539740,Godzilla X Kong: The New Empire,2024,unique_title,1
+Gone Girl,tt2267998,Gone Girl,2014,unique_title,1
+Goosebumps 2: Haunted Halloween,tt5664636,Goosebumps 2: Haunted Halloween,2018,unique_title,1
+Grand Theft Auto VI: An Extended Look,,,,no_imdb_film_match,0
+Green Book,tt6966692,Green Book,2018,unique_title,1
+Grown Ups,tt1375670,Grown Ups,2010,vote_dominance_heuristic,4
+Grown Ups 2,tt2191701,Grown Ups 2,2013,unique_title,1
+Guarding Stars,tt6611324,Guarding Stars,2026,unique_title,1
+Hack Your Health: The Secrets of Your Gut,tt31316096,Hack Your Health: The Secrets of Your Gut,2024,unique_title,1
+Halloween,,,,ambiguous_imdb_title,7
+Halloween Ends,tt10665342,Halloween Ends,2022,unique_title,1
+Happy Gilmore,tt0116483,Happy Gilmore,1996,unique_title,1
+Happy Gilmore 2,tt31868189,Happy Gilmore 2,2025,unique_title,1
+Harold and the Purple Crayon,tt1609486,Harold and the Purple Crayon,2024,unique_title,1
+Havoc,,,,ambiguous_imdb_title,5
+Heart Eyes,tt32558992,Heart Eyes,2025,unique_title,1
+Heart of Champions,tt10314548,Heart of Champions,2021,unique_title,1
+Heart of the Hunter,tt28943278,Heart of the Hunter,2024,unique_title,1
+Heartland,,,,ambiguous_imdb_title,6
+Here,tt18272208,Here,2024,vote_dominance_heuristic,7
+Hereditary,tt7784604,Hereditary,2018,unique_title,1
+Hillbilly Elegy,tt6772802,Hillbilly Elegy,2020,unique_title,1
+Him,tt20990442,Him,2025,vote_dominance_heuristic,12
+His Three Daughters,tt28491891,His Three Daughters,2023,unique_title,1
+Hit Man,tt20215968,Hit Man,2023,vote_dominance_heuristic,5
+Hoax: The Kidnapping of Sherri Papini,tt23697628,Hoax: The Kidnapping of Sherri Papini,2023,unique_title,1
+Hollywood Dirt,tt6649066,Hollywood Dirt,2017,unique_title,1
+Home,,,,ambiguous_imdb_title,55
+Homefront,tt2312718,Homefront,2013,vote_dominance_heuristic,5
+Honest Thief,tt1838556,Honest Thief,2020,unique_title,1
+Honeymoon Crasher,tt35300972,Honeymoon Crasher,2025,unique_title,1
+Horizon: An American Saga: Chapter 1,tt17505010,Horizon: An American Saga - Chapter 1,2024,unique_title,1
+Horrible Bosses 2,tt2170439,Horrible Bosses 2,2014,unique_title,1
+Horton Hears a Who!,tt0451079,Horton Hears a Who!,2008,vote_dominance_heuristic,2
+Hostiles,tt5478478,Hostiles,2017,vote_dominance_heuristic,2
+Hot Frosty,tt32359447,Hot Frosty,2024,unique_title,1
+Hot Wheels Let's Race: Attack of the T-Rex,,,,no_imdb_film_match,0
+Hotel Transylvania,tt0837562,Hotel Transylvania,2012,vote_dominance_heuristic,2
+Hotel Transylvania 2,tt2510894,Hotel Transylvania 2,2015,vote_dominance_heuristic,2
+Hotel Transylvania 3: Summer Vacation,tt5220122,Hotel Transylvania 3: Summer Vacation,2018,unique_title,1
+How to Rob a Bank,tt32308418,How to Rob a Bank,2024,vote_dominance_heuristic,2
+How to Train Your Dragon,,,,ambiguous_imdb_title,2
+Hubie Halloween,tt10682266,Hubie Halloween,2020,unique_title,1
+Hunting Housewives,tt28833276,Hunting Housewives,2024,unique_title,1
+"Husband, Father, Killer: The Alyssa Pladl Story",tt33353846,"Husband, Father, Killer: The Alyssa Pladl Story",2024,unique_title,1
+I Know What You Did Last Summer,,,,ambiguous_imdb_title,3
+I Still Believe,tt9779516,I Still Believe,2020,unique_title,1
+IT'S WHAT'S INSIDE,tt14577874,It's What's Inside,2024,unique_title,1
+Ice Age,tt0268380,Ice Age,2002,vote_dominance_heuristic,3
+Ice Age 2: The Meltdown,,,,no_imdb_film_match,0
+Ice Age 4: Continental Drift,,,,no_imdb_film_match,0
+Ice Age 5: Collision Course,,,,no_imdb_film_match,0
+Ice Age: Dawn of the Dinosaurs,tt1080016,Ice Age: Dawn of the Dinosaurs,2009,unique_title,1
+Ice Road: Vengeance,tt27621210,Ice Road: Vengeance,2025,unique_title,1
+Idiocracy,tt0387808,Idiocracy,2006,unique_title,1
+In Your Dreams,,,,ambiguous_imdb_title,8
+In a Holidaze,tt34691287,In a Holidaze,2026,unique_title,1
+In the Heart of the Sea,tt1390411,In the Heart of the Sea,2015,unique_title,1
+In the Land of Saints and Sinners,tt15782690,In the Land of Saints and Sinners,2023,unique_title,1
+Incoming,,,,ambiguous_imdb_title,3
+Independence Day,tt0116629,Independence Day,1996,vote_dominance_heuristic,5
+Inside the Mind of a Dog,tt32907397,Inside the Mind of a Dog,2024,unique_title,1
+Insidious: Out of the Further,tt32393988,Insidious: Out of the Further,2026,unique_title,1
+Instant Family,tt7401588,Instant Family,2018,vote_dominance_heuristic,2
+Interstellar,tt0816692,Interstellar,2014,unique_title,1
+Into the Fire: The Lost Daughter,,,,no_imdb_film_match,0
+Irish Wish,tt21957774,Irish Wish,2024,unique_title,1
+It Chapter Two,tt7349950,It: Chapter Two,2019,unique_title,1
+It Ends With Us,tt10655524,It Ends with Us,2024,unique_title,1
+Jack Reacher,tt0790724,Jack Reacher,2012,unique_title,1
+Jack Reacher: Never Go Back,tt3393786,Jack Reacher: Never Go Back,2016,unique_title,1
+Jack the Giant Slayer,tt1351685,Jack the Giant Slayer,2013,unique_title,1
+Jailbreak: Love on the Run,tt33058713,Jailbreak: Love on the Run,2024,unique_title,1
+Jay Kelly,tt30446847,Jay Kelly,2025,unique_title,1
+Jennifer's Body,tt1131734,Jennifer's Body,2009,unique_title,1
+Jigsaw,tt3348730,Jigsaw,2017,vote_dominance_heuristic,7
+Jingle Bell Heist,tt24852126,Jingle Bell Heist,2025,unique_title,1
+Joe’s College Road Trip,tt33603921,Tyler Perry's Joe's College Road Trip,2026,unique_title,1
+John Wick,tt2911666,John Wick,2014,unique_title,1
+John Wick: Chapter 2,tt4425200,John Wick: Chapter 2,2017,unique_title,1
+John Wick: Chapter 3 - Parabellum,tt6146586,John Wick: Chapter 3 - Parabellum,2019,unique_title,1
+Journey 2: The Mysterious Island,tt1397514,Journey 2: The Mysterious Island,2012,unique_title,1
+Jumanji: Welcome to the Jungle,tt2283362,Jumanji: Welcome to the Jungle,2017,unique_title,1
+Jurassic World,tt0369610,Jurassic World,2015,unique_title,1
+Jurassic World Rebirth,tt31036941,Jurassic World: Rebirth,2025,unique_title,1
+Jurassic World: Dominion,tt8041270,Jurassic World: Dominion,2022,unique_title,1
+Jurassic World: Fallen Kingdom,tt4881806,Jurassic World: Fallen Kingdom,2018,unique_title,1
+Just Go With It,tt1564367,Just Go with It,2011,unique_title,1
+K.O.,,,,ambiguous_imdb_title,5
+KPop Demon Hunters,tt14205554,KPop Demon Hunters,2025,unique_title,1
+Kandahar,,,,ambiguous_imdb_title,3
+Karate Kid: Legends,tt1674782,Karate Kid: Legends,2025,unique_title,1
+Kidnapped in Her Own Home: The Martha Carelli Story,tt39182249,Kidnapped in Her Own Home: The Martha Carelli Story,2026,unique_title,1
+Kidnapped: Elizabeth Smart,tt39140662,Kidnapped: Elizabeth Smart,2026,unique_title,1
+Kill 'Em All 2,tt6549510,Kill Em All 2,2024,unique_title,1
+Kinda Pregnant,tt30253036,Kinda Pregnant,2025,unique_title,1
+King Arthur: Legend of the Sword,tt1972591,King Arthur: Legend of the Sword,2017,unique_title,1
+King Richard,tt9620288,King Richard,2021,unique_title,1
+Knock at the Cabin,tt8272064,Knock at the Cabin,2023,unique_title,1
+Knocked Up,tt0478311,Knocked Up,2007,vote_dominance_heuristic,2
+Kraven the Hunter,tt8790086,Kraven the Hunter,2024,unique_title,1
+Kung Fu Panda 4,tt21692408,Kung Fu Panda 4,2024,unique_title,1
+La Dolce Villa,tt31519456,La Dolce Villa,2025,unique_title,1
+Ladies First,tt34611082,Ladies First,2026,vote_dominance_heuristic,4
+Land of Bad,tt19864802,Land of Bad,2024,unique_title,1
+Last Bullet,tt29768333,Last Bullet,2025,unique_title,1
+Law Abiding Citizen,tt1197624,Law Abiding Citizen,2009,unique_title,1
+Let Go,,,,ambiguous_imdb_title,4
+Life of the Party,tt5619332,Life of the Party,2018,vote_dominance_heuristic,9
+Life or Something Like It,tt0282687,Life or Something Like It,2002,unique_title,1
+Lift,tt14371878,Lift,2024,vote_dominance_heuristic,13
+Little,tt8085790,Little,2019,vote_dominance_heuristic,2
+Little Brother,tt34888871,Little Brother,2026,vote_dominance_heuristic,4
+Logan Lucky,tt5439796,Logan Lucky,2017,unique_title,1
+Lonely Planet,tt20194882,Lonely Planet,2024,vote_dominance_heuristic,4
+Love the Coopers,tt2279339,Love the Coopers,2015,unique_title,1
+"Lover, Stalker, Killer",tt30852970,Lover Stalker Killer,2024,unique_title,1
+Lucy,tt2872732,Lucy,2014,vote_dominance_heuristic,5
+M3GAN 2.0,tt26342662,M3GAN 2.0,2025,unique_title,1
+Madagascar,tt0351283,Madagascar,2005,vote_dominance_heuristic,3
+Madagascar: Escape 2 Africa,tt0479952,Madagascar: Escape 2 Africa,2008,unique_title,1
+Madame Web,tt11057302,Madame Web,2024,unique_title,1
+Made in Italy,,,,ambiguous_imdb_title,4
+Madea’s Destination Wedding,tt33299083,Madea's Destination Wedding,2025,unique_title,1
+Man on Fire,tt0328107,Man on Fire,2004,vote_dominance_heuristic,4
+Marry Me,tt10223460,Marry Me,2022,vote_dominance_heuristic,8
+Martha,,,,ambiguous_imdb_title,13
+Mary Mother of Jesus,tt0214930,"Mary, Mother of Jesus",1999,unique_title,1
+Maternal Instinct,tt42863533,Maternal Instinct,2026,vote_dominance_heuristic,3
+Matilda,tt0117008,Matilda,1996,vote_dominance_heuristic,5
+Maze Runner: Death Cure,,,,no_imdb_film_match,0
+Maze Runner: The Scorch Trials,tt4046784,Maze Runner: The Scorch Trials,2015,unique_title,1
+Mea Culpa,,,,ambiguous_imdb_title,8
+Mean Girls,tt0377092,Mean Girls,2004,vote_dominance_heuristic,2
+Meet Me Next Christmas,tt20502488,Meet Me Next Christmas,2024,unique_title,1
+Meg 2: The Trench,tt9224104,Meg 2: The Trench,2023,unique_title,1
+Megamind,tt1001526,Megamind,2010,unique_title,1
+Megan Leavey,tt4899370,Megan Leavey,2017,unique_title,1
+Mending the Line,tt9201772,Mending the Line,2022,vote_dominance_heuristic,2
+Midnight in the Switchgrass,tt11656220,Midnight in the Switchgrass,2021,unique_title,1
+Midway,,,,ambiguous_imdb_title,3
+Migration,tt6495056,Migration,2023,vote_dominance_heuristic,4
+Mike and Dave Need Wedding Dates,tt2823054,Mike and Dave Need Wedding Dates,2016,unique_title,1
+Miller's Girl,tt8310486,Miller's Girl,2024,unique_title,1
+Minions,tt2293640,Minions,2015,unique_title,1
+Minions: The Rise of Gru,tt5113044,Minions: The Rise of Gru,2022,unique_title,1
+Miracles from Heaven,tt4257926,Miracles from Heaven,2016,unique_title,1
+Miss Congeniality,tt0212346,Miss Congeniality,2000,unique_title,1
+Mission: Impossible - Dead Reckoning,,,,no_imdb_film_match,0
+Mortal Engines,tt1571234,Mortal Engines,2018,unique_title,1
+Mortal Kombat,,,,ambiguous_imdb_title,2
+Mother of the Bride,tt26926267,Mother of the Bride,2024,vote_dominance_heuristic,3
+Mother's Day,,,,ambiguous_imdb_title,14
+Moving On,,,,ambiguous_imdb_title,12
+Murder at Yellowstone City,tt11552344,Murder at Yellowstone City,2022,unique_title,1
+Murder in Monaco,tt38984577,Murder in Monaco,2025,unique_title,1
+"My Father, the BTK Killer",tt38466379,"My Father, the BTK Killer",2025,unique_title,1
+My Oxford Year,tt4978342,My Oxford Year,2025,unique_title,1
+My Secret Santa,tt35219851,My Secret Santa,2025,unique_title,1
+Mysteries of the Terracotta Warriors,tt32451344,Mysteries of the Terracotta Warriors,2024,unique_title,1
+Never Surrender,,,,ambiguous_imdb_title,3
+Next Friday,tt0195945,Next Friday,2000,unique_title,1
+Night Always Comes,tt31567422,Night Always Comes,2025,unique_title,1
+Night School,tt6781982,Night School,2018,vote_dominance_heuristic,5
+Night at the Museum,tt0477347,Night at the Museum,2006,unique_title,1
+No Sleep 'Til Christmas,tt2043993,No Sleep 'Til Christmas,2018,unique_title,1
+No Time to Die,tt2382320,No Time to Die,2021,vote_dominance_heuristic,3
+Noah,tt1959490,Noah,2014,vote_dominance_heuristic,9
+Nobody 2,tt28996126,Nobody 2,2025,unique_title,1
+Nobody Dumps My Daughter,tt33351116,Nobody Dumps My Daughter,2024,unique_title,1
+Nonnas,tt28309594,Nonnas,2025,unique_title,1
+Nope,tt10954984,Nope,2022,unique_title,1
+Nothing to Lose,,,,ambiguous_imdb_title,10
+Now You See Me,tt1670345,Now You See Me,2013,vote_dominance_heuristic,3
+Now You See Me 2,tt3110958,Now You See Me 2,2016,unique_title,1
+Nuremberg,tt29567915,Nuremberg,2025,vote_dominance_heuristic,3
+Obsession,tt37287335,Obsession,2025,vote_dominance_heuristic,28
+Office Romance,,,,ambiguous_imdb_title,2
+Officer Black Belt,tt28494829,Officer Black Belt,2024,unique_title,1
+Oklahoma City Bombing: American Terror,tt36351149,Oklahoma City Bombing: American Terror,2025,unique_title,1
+Old Henry,tt12731980,Old Henry,2021,vote_dominance_heuristic,2
+On the Line,,,,ambiguous_imdb_title,14
+One Last Adventure: The Making of Stranger Things 5,tt39307872,One Last Adventure: The Making of Stranger Things 5,2026,unique_title,1
+One More Shot,tt27110516,One More Shot,2024,vote_dominance_heuristic,4
+One of Them Days,tt32221196,One of Them Days,2025,unique_title,1
+Ordinary Angels,tt4996328,Ordinary Angels,2024,vote_dominance_heuristic,2
+Orion and the Dark,tt28066777,Orion and the Dark,2024,unique_title,1
+Our Little Secret,tt31022050,Our Little Secret,2024,vote_dominance_heuristic,3
+Overboard (2018),,,,no_imdb_film_match,0
+PAW Patrol: The Mighty Movie,tt15837338,PAW Patrol: The Mighty Movie,2023,unique_title,1
+Pacific Rim,tt1663662,Pacific Rim,2013,unique_title,1
+Paddington in Peru,tt5822536,Paddington in Peru,2024,unique_title,1
+Passengers,tt1355644,Passengers,2016,vote_dominance_heuristic,8
+Paul,tt1092026,Paul,2011,vote_dominance_heuristic,6
+Paw Patrol: The Movie,tt11832046,PAW Patrol: The Movie,2021,unique_title,1
+Peaky Blinders: The Immortal Man,tt15574124,Peaky Blinders: The Immortal Man,2026,unique_title,1
+Penguins of Madagascar: The Movie,,,,no_imdb_film_match,0
+People We Meet on Vacation,tt22740896,People We Meet on Vacation,2026,unique_title,1
+Percy Jackson & the Olympians: The Lightning Thief,tt0814255,Percy Jackson & the Olympians: The Lightning Thief,2010,unique_title,1
+Percy Jackson: Sea of Monsters,tt1854564,Percy Jackson: Sea of Monsters,2013,unique_title,1
+Pig,tt11003218,Pig,2021,vote_dominance_heuristic,6
+Pitch Perfect,tt1981677,Pitch Perfect,2012,unique_title,1
+Pitch Perfect 2,tt2848292,Pitch Perfect 2,2015,unique_title,1
+Pixels,tt2120120,Pixels,2015,vote_dominance_heuristic,2
+Plane,tt5884796,Plane,2023,unique_title,1
+Plankton: The Movie,tt32560777,Plankton: The Movie,2025,unique_title,1
+Players,,,,ambiguous_imdb_title,4
+Premonition,tt0477071,Premonition,2007,vote_dominance_heuristic,7
+Pretty Woman,tt0100405,Pretty Woman,1990,vote_dominance_heuristic,3
+Primetime Preacher$,tt48434154,Primetime Preacher$,2026,unique_title,1
+Priscilla,tt22041854,Priscilla,2023,unique_title,1
+Proxies,tt38973703,Proxies,2026,vote_dominance_heuristic,2
+Puss in Boots: The Last Wish,tt3915174,Puss in Boots: The Last Wish,2022,unique_title,1
+Queen Bees,tt8338076,Queen Bees,2021,unique_title,1
+Queenpins,tt9054192,Queenpins,2021,unique_title,1
+RED,tt1245526,RED,2010,vote_dominance_heuristic,21
+Rambo: Last Blood,tt1206885,Rambo: Last Blood,2019,unique_title,1
+Ready Player One,tt1677720,Ready Player One,2018,vote_dominance_heuristic,2
+Ready or Not,tt7798634,Ready or Not,2019,vote_dominance_heuristic,5
+Rebel Moon — Part Two: The Scargiver,tt23137904,Rebel Moon - Part Two: The Scargiver,2024,unique_title,1
+Rebel Ridge,tt11301886,Rebel Ridge,2024,unique_title,1
+Red Eye,tt0421239,Red Eye,2005,vote_dominance_heuristic,4
+Redeeming Love,tt11365186,Redeeming Love,2022,vote_dominance_heuristic,2
+Remarkably Bright Creatures,tt33100314,Remarkably Bright Creatures,2026,unique_title,1
+Reminders of Him,tt33714084,Reminders of Him,2026,unique_title,1
+Renegades,,,,ambiguous_imdb_title,5
+Ride Along 2,tt2869728,Ride Along 2,2016,unique_title,1
+Rio,tt1436562,Rio,2011,vote_dominance_heuristic,6
+Rio 2,tt2357291,Rio 2,2014,unique_title,1
+Rob Lowe: The Outsider,tt47597255,Rob Lowe: The Outsider,2026,unique_title,1
+Rob Peace,tt10740926,Rob Peace,2024,unique_title,1
+Robin Hood,,,,ambiguous_imdb_title,12
+Roommates,,,,ambiguous_imdb_title,21
+"Ruby Gillman, Teenage Kraken",tt27155038,Ruby Gillman: Teenage Kraken,2023,unique_title,1
+Run All Night,tt2199571,Run All Night,2015,unique_title,1
+Runaway Jury,tt0313542,Runaway Jury,2003,unique_title,1
+Rush Hour,tt0120812,Rush Hour,1998,vote_dominance_heuristic,6
+Rush Hour 2,tt0266915,Rush Hour 2,2001,unique_title,1
+Russell Brand: Open Secret,tt50969289,Russell Brand: Open Secret,2026,unique_title,1
+Rust Creek,tt6610158,Rust Creek,2018,unique_title,1
+Ruth & Boaz,tt32306048,Ruth & Boaz,2025,unique_title,1
+STRAW,tt32550101,Straw,2025,unique_title,1
+Sacrifice,,,,ambiguous_imdb_title,28
+Safe Haven,tt1702439,Safe Haven,2013,vote_dominance_heuristic,4
+San Andreas,tt2126355,San Andreas,2015,unique_title,1
+Saturday Night,tt27657135,Saturday Night,2024,vote_dominance_heuristic,6
+Saving Bikini Bottom: The Sandy Cheeks Movie,tt23063732,Saving Bikini Bottom: The Sandy Cheeks Movie,2024,unique_title,1
+Scream,,,,ambiguous_imdb_title,9
+Scream VI,tt17663992,Scream VI,2023,unique_title,1
+Secret Mall Apartment,tt21221386,Secret Mall Apartment,2024,unique_title,1
+Seduced by His Lies,tt35048044,Seduced by His Lies,2025,unique_title,1
+Selena y Los Dinos: A Family’s Legacy,,,,no_imdb_film_match,0
+Seraphim Falls,tt0479537,Seraphim Falls,2006,unique_title,1
+Shark Tale,tt0307453,Shark Tale,2004,unique_title,1
+Shark Whisperer,tt32307524,Shark Whisperer,2025,unique_title,1
+Shipwrecked: Nightmare at Sea,,,,no_imdb_film_match,0
+Shirley,,,,ambiguous_imdb_title,5
+Shrek,tt0126029,Shrek,2001,unique_title,1
+Shrek 2,tt0298148,Shrek 2,2004,unique_title,1
+Shrek Forever After,tt0892791,Shrek Forever After,2010,unique_title,1
+Shrek the Third,tt0413267,Shrek the Third,2007,unique_title,1
+Sicario,tt3397884,Sicario,2015,vote_dominance_heuristic,2
+Sicario: Day of the Soldado,tt5052474,Sicario: Day of the Soldado,2018,unique_title,1
+Sing,tt3470600,Sing,2016,vote_dominance_heuristic,4
+Sisters,,,,ambiguous_imdb_title,25
+Sisu: Road to Revenge,tt31844586,Sisu: Road to Revenge,2025,unique_title,1
+Skyscraper,tt5758778,Skyscraper,2018,vote_dominance_heuristic,4
+Smurfs: The Lost Village,tt2398241,Smurfs: The Lost Village,2017,unique_title,1
+Sniper: No Nation,tt39538786,Sniper: No Nation,2026,unique_title,1
+Sniper: The Last Stand,tt34910018,Sniper: The Last Stand,2025,unique_title,1
+Society of the Snow,tt16277242,Society of the Snow,2023,unique_title,1
+Song Sung Blue,tt30343021,Song Sung Blue,2025,vote_dominance_heuristic,2
+Sonic the Hedgehog,tt3794354,Sonic the Hedgehog,2020,unique_title,1
+Sonic the Hedgehog 2,tt12412888,Sonic the Hedgehog 2,2022,unique_title,1
+Soul on Fire,tt28078628,Soul on Fire,2025,unique_title,1
+Space Jam: A New Legacy,tt3554046,Space Jam: A New Legacy,2021,unique_title,1
+Spaceman,tt11097384,Spaceman,2024,vote_dominance_heuristic,4
+Spectre,tt2379713,Spectre,2015,vote_dominance_heuristic,3
+Spellbound,,,,ambiguous_imdb_title,16
+Spider-Man: Homecoming,tt2250912,Spider-Man: Homecoming,2017,unique_title,1
+Spider-Man: Into the Spider-Verse,tt4633694,Spider-Man: Into the Spider-Verse,2018,unique_title,1
+Split,tt4972582,Split,2016,vote_dominance_heuristic,16
+Steps,tt14413964,Steps,2026,vote_dominance_heuristic,7
+Stolen Baby: The Murder of Heidi Broussard,tt29280965,Stolen Baby: The Murder of Heidi Broussard,2023,unique_title,1
+Straight Outta Compton,tt1398426,Straight Outta Compton,2015,unique_title,1
+Striking Distance,tt0108238,Striking Distance,1993,unique_title,1
+Subservience,tt24871974,Subservience,2024,unique_title,1
+Suitcase Killer: The Melanie McGuire Story,tt19813094,Suitcase Killer: The Melanie McGuire Story,2022,unique_title,1
+Surviving Hurricane Otis,tt37961714,Surviving Hurricane Otis,2026,unique_title,1
+Swapped,tt29552248,Swapped,2026,vote_dominance_heuristic,3
+Sweet Bobby: My Catfish Nightmare,tt33484071,Sweet Bobby: My Catfish Nightmare,2024,unique_title,1
+Sweet Home Alabama,tt0256415,Sweet Home Alabama,2002,unique_title,1
+Taken in Plain Sight,tt33035883,Taken in Plain Sight,2024,unique_title,1
+Talk to Me,tt10638522,Talk to Me,2022,vote_dominance_heuristic,12
+Tarot,tt14088510,Tarot,2024,vote_dominance_heuristic,7
+Ted 2,tt2637276,Ted 2,2015,unique_title,1
+Teen Titans Go! To the Movies,tt7424200,Teen Titans GO! To the Movies,2018,unique_title,1
+Teenage Mutant Ninja Turtles: Out of the Shadows,tt3949660,Teenage Mutant Ninja Turtles: Out of the Shadows,2016,unique_title,1
+Tell Them You Love Me,tt29142525,Tell Them You Love Me,2023,unique_title,1
+Terror Comes Knocking: The Marcela Borges Story,tt34601141,Terror Comes Knocking: The Marcela Borges Story,2025,unique_title,1
+Terry McMillan Presents: Forever,tt33015394,Forever,2024,unique_title,1
+"Terry McMillan Presents: His, Hers & Ours",,,,no_imdb_film_match,0
+"Terry McMillan Presents: Preach, Pray, Love",tt38895958,"Terry McMillan Presents: Preach, Pray, Love",2025,unique_title,1
+Thanksgiving,tt1448754,Thanksgiving,2023,vote_dominance_heuristic,4
+That Christmas,tt14855468,That Christmas,2024,unique_title,1
+The 355,tt8356942,The 355,2022,unique_title,1
+The 5th Wave,tt2304933,The 5th Wave,2016,unique_title,1
+The A-Team,tt0429493,The A-Team,2010,unique_title,1
+The Abyss,tt0096754,The Abyss,1989,vote_dominance_heuristic,5
+The Accountant,tt2140479,The Accountant,2016,vote_dominance_heuristic,4
+The Addams Family,,,,ambiguous_imdb_title,2
+The Addams Family 2,tt11125620,The Addams Family 2,2021,unique_title,1
+The Age of Adaline,tt1655441,The Age of Adaline,2015,unique_title,1
+The Angry Birds Movie 2,tt6095472,The Angry Birds Movie 2,2019,unique_title,1
+The Bad Guardian,tt31938105,The Bad Guardian,2024,unique_title,1
+The Bad Guys,tt8115900,The Bad Guys,2022,vote_dominance_heuristic,4
+The Bad Guys 2,tt30017619,The Bad Guys 2,2025,unique_title,1
+The Black Phone,tt7144666,The Black Phone,2021,unique_title,1
+The Blind Side,tt0878804,The Blind Side,2009,unique_title,1
+The Body in the Locker,tt36364892,The Body in the Locker,2025,unique_title,1
+The Boss,tt2702724,The Boss,2016,vote_dominance_heuristic,13
+The Boss Baby,tt3874544,The Boss Baby,2017,unique_title,1
+The Boy Next Door,tt3181822,The Boy Next Door,2015,vote_dominance_heuristic,5
+The Breadwinner,,,,ambiguous_imdb_title,4
+The Bricklayer,tt2016303,The Bricklayer,2023,vote_dominance_heuristic,3
+The Captive,tt2326612,The Captive,2014,vote_dominance_heuristic,9
+The Carman Family Deaths,tt31137117,The Carman Family Deaths,2025,unique_title,1
+The Children's Train,tt29242846,The Children's Train,2024,unique_title,1
+The Christmas Chronicles,tt2990140,The Christmas Chronicles,2018,unique_title,1
+The Christmas Switch,,,,ambiguous_imdb_title,2
+The Courier,,,,ambiguous_imdb_title,8
+The Covenant,,,,ambiguous_imdb_title,6
+The Crash,,,,ambiguous_imdb_title,6
+The Creator,tt11858890,The Creator,2023,vote_dominance_heuristic,5
+The Croods,tt0481499,The Croods,2013,unique_title,1
+The Dark Knight,tt0468569,The Dark Knight,2008,vote_dominance_heuristic,2
+The Dating App Killer: The Monica White Story,tt39444441,The Dating App Killer: The Monica White Story,2026,unique_title,1
+The Day After Tomorrow,tt0319262,The Day After Tomorrow,2004,vote_dominance_heuristic,3
+The Dead Don't Die,tt8695030,The Dead Don't Die,2019,vote_dominance_heuristic,2
+The Debt Collector,,,,ambiguous_imdb_title,4
+The Deliverance,tt4196566,The Deliverance,2024,unique_title,1
+The Electric State,tt7766378,The Electric State,2025,unique_title,1
+The Emoji Movie,tt4877122,The Emoji Movie,2017,unique_title,1
+The Equalizer,tt0455944,The Equalizer,2014,vote_dominance_heuristic,2
+The Equalizer 2,tt3766354,The Equalizer 2,2018,unique_title,1
+The Equalizer 3,tt17024450,The Equalizer 3,2023,unique_title,1
+The Expendables 4,tt3291150,The Expendables 4,2023,unique_title,1
+The Fast and the Furious,tt0232500,The Fast and the Furious,2001,vote_dominance_heuristic,2
+The Fate of the Furious,tt4630562,The Fate of the Furious,2017,unique_title,1
+The Fifth Element,tt0119116,The Fifth Element,1997,vote_dominance_heuristic,2
+The Flash,tt0439572,The Flash,2023,vote_dominance_heuristic,2
+The Flintstones,tt0109813,The Flintstones,1994,unique_title,1
+The Forge,tt26731216,The Forge,2024,unique_title,1
+The Garfield Movie,tt5779228,The Garfield Movie,2024,unique_title,1
+The Girl Who Got Away,tt11859012,The Girl Who Got Away,2021,unique_title,1
+The Good Liar,tt5563334,The Good Liar,2019,unique_title,1
+The Gospel of Christmas,tt38420997,The Gospel of Christmas,2026,unique_title,1
+The Great Flood,tt29927663,The Great Flood,2025,vote_dominance_heuristic,2
+The Great Wall,tt2034800,The Great Wall,2016,vote_dominance_heuristic,4
+The Greatest Night in Pop,tt30796448,The Greatest Night in Pop,2024,unique_title,1
+The Hangover,tt1119646,The Hangover,2009,vote_dominance_heuristic,2
+The Hangover: Part II,tt1411697,The Hangover Part II,2011,unique_title,1
+The Hating Game,tt8718158,The Hating Game,2021,unique_title,1
+The Hill,,,,ambiguous_imdb_title,10
+The Hitman's Wife's Bodyguard,,,,no_imdb_film_match,0
+The Hitman’s Bodyguard,tt1959563,The Hitman's Bodyguard,2017,unique_title,1
+"The Hunchback, Soul of Paris",tt37267166,"The Hunchback, Soul of Paris",2026,unique_title,1
+The Hunger Games,tt1392170,The Hunger Games,2012,vote_dominance_heuristic,2
+The Hunger Games: The Ballad of Songbirds and Snakes,,,,no_imdb_film_match,0
+The Hustle,tt1298644,The Hustle,2019,vote_dominance_heuristic,4
+The Infiltrator,tt1355631,The Infiltrator,2016,vote_dominance_heuristic,4
+The Intern,tt2361509,The Intern,2015,vote_dominance_heuristic,4
+The Investigation of Lucy Letby,tt39389929,The Investigation of Lucy Letby,2026,unique_title,1
+The Island,tt0399201,The Island,2005,vote_dominance_heuristic,24
+The Judge,tt1872194,The Judge,2014,vote_dominance_heuristic,11
+The Kitchen,,,,ambiguous_imdb_title,8
+The Last House,tt32268156,The Last House,2026,vote_dominance_heuristic,4
+The Last Witch Hunter,tt1618442,The Last Witch Hunter,2015,unique_title,1
+The Legend of Hercules,tt1043726,The Legend of Hercules,2014,unique_title,1
+The Legend of Tarzan,tt0918940,The Legend of Tarzan,2016,unique_title,1
+The Lego Batman Movie,tt4116284,The Lego Batman Movie,2017,unique_title,1
+The Lego Movie,tt1490017,The Lego Movie,2014,unique_title,1
+The Life List,tt2172954,The Life List,2025,unique_title,1
+The Little Rascals,tt0110366,The Little Rascals,1994,vote_dominance_heuristic,2
+The Little Things,tt10016180,The Little Things,2021,vote_dominance_heuristic,6
+The Long Game,tt7738330,The Long Game,2023,vote_dominance_heuristic,3
+The Lost Children,tt34058121,The Lost Children,2024,vote_dominance_heuristic,4
+The Lost City,tt13320622,The Lost City,2022,vote_dominance_heuristic,8
+The Man from U.N.C.L.E.,tt1638355,The Man from U.N.C.L.E.,2015,unique_title,1
+The Marked Woman,tt32129938,The Marked Woman,2026,vote_dominance_heuristic,2
+The Marksman,tt6902332,The Marksman,2021,vote_dominance_heuristic,3
+The Matchmaker's Playbook,tt7913934,The Matchmaker's Playbook,2018,unique_title,1
+The Maze Runner,tt1790864,The Maze Runner,2014,unique_title,1
+The Mechanic,,,,ambiguous_imdb_title,3
+The Menendez Brothers,tt33481094,The Menendez Brothers,2024,unique_title,1
+The Menu,tt9764362,The Menu,2022,vote_dominance_heuristic,2
+The Merry Gentlemen,tt32368345,The Merry Gentlemen,2024,unique_title,1
+The Ministry of Ungentlemanly Warfare,tt5177120,The Ministry of Ungentlemanly Warfare,2024,unique_title,1
+The Miracle Club,tt12712604,The Miracle Club,2023,unique_title,1
+The Mosquito Bowl,tt36413910,The Mosquito Bowl,2026,unique_title,1
+The Mummy,,,,ambiguous_imdb_title,8
+The Murder of Rachel Nickell,tt42192165,The Murder of Rachel Nickell,2026,unique_title,1
+The Old Guard,tt7556122,The Old Guard,2020,vote_dominance_heuristic,3
+The Old Guard 2,tt14961624,The Old Guard 2,2025,unique_title,1
+The Orphans,tt35330717,The Orphans,2025,vote_dominance_heuristic,3
+The Passion of the Christ,tt0335345,The Passion of the Christ,2004,unique_title,1
+The Peanut Butter Falcon,tt4364194,The Peanut Butter Falcon,2019,unique_title,1
+The Peanuts Movie,tt2452042,The Peanuts Movie,2015,unique_title,1
+The Perfect Neighbor,tt34962891,The Perfect Neighbor,2025,vote_dominance_heuristic,2
+The Platform 2,tt27729779,The Platform 2,2024,unique_title,1
+The Postcard Killings,tt4106514,The Postcard Killings,2020,unique_title,1
+The Proposal,tt1041829,The Proposal,2009,vote_dominance_heuristic,9
+The Requin,tt11348232,The Requin,2022,unique_title,1
+The Rip,tt32642706,The Rip,2026,unique_title,1
+The Royal We,tt35558973,The Royal We,2025,unique_title,1
+The Rundown,tt0327850,The Rundown,2003,vote_dominance_heuristic,2
+The Sandlot,tt0108037,The Sandlot,1993,unique_title,1
+The Secret Life of Bees,tt0416212,The Secret Life of Bees,2008,unique_title,1
+The Secret Life of Pets,tt2709768,The Secret Life of Pets,2016,unique_title,1
+The Secret Woman,tt37275992,The Secret Woman,2026,vote_dominance_heuristic,2
+The Seemingly Perfect Family,tt38598321,Seemingly Perfect Family,2026,unique_title,1
+The Six Triple Eight,tt24458622,The Six Triple Eight,2024,unique_title,1
+The Smurfs,tt0472181,The Smurfs,2011,unique_title,1
+The Star,,,,ambiguous_imdb_title,7
+The Super Mario Bros. Movie,tt6718170,The Super Mario Bros. Movie,2023,unique_title,1
+The Super Mario Galaxy Movie,tt28650488,The Super Mario Galaxy Movie,2026,unique_title,1
+The Thicket,tt4058618,The Thicket,2024,unique_title,1
+The Thursday Murder Club,tt12001534,The Thursday Murder Club,2025,unique_title,1
+The Truth About Jussie Smollett?,tt37670615,The Truth About Jussie Smollett?,2025,unique_title,1
+The Truth and Tragedy of Moriah Wilson,tt32572716,The Truth and Tragedy of Moriah Wilson,2026,unique_title,1
+The Twilight Saga: New Moon,tt1259571,The Twilight Saga: New Moon,2009,unique_title,1
+The Twister: Caught in the Storm,tt35882698,The Twister: Caught in the Storm,2025,unique_title,1
+The Twits,tt0498396,The Twits,2025,unique_title,1
+The Union,tt12610390,The Union,2024,vote_dominance_heuristic,3
+The Vow,tt1606389,The Vow,2012,vote_dominance_heuristic,6
+The Wages of Fear,tt0046268,The Wages of Fear,1953,vote_dominance_heuristic,2
+The Watchers,tt26736843,The Watchers,2024,vote_dominance_heuristic,5
+The Whisper Man,tt11561116,The Whisper Man,2026,unique_title,1
+The Widower: 'Til Death Do Us Part,tt44568097,The Widower: 'Til Death Do Us Part,2026,unique_title,1
+The Wild Robot,tt29623480,The Wild Robot,2024,unique_title,1
+The Woman in Cabin 10,tt7130300,The Woman in Cabin 10,2025,unique_title,1
+The Wrong Paris,tt33039440,The Wrong Paris,2025,unique_title,1
+Thelma the Unicorn,tt10442352,Thelma the Unicorn,2024,unique_title,1
+Think Like a Man Too,tt2239832,Think Like a Man Too,2014,unique_title,1
+Those Who Wish Me Dead,tt3215824,Those Who Wish Me Dead,2021,unique_title,1
+Thrash,tt32362890,Thrash,2026,unique_title,1
+Ticket to Paradise,tt14109724,Ticket to Paradise,2022,vote_dominance_heuristic,6
+Time Cut,tt14857528,Time Cut,2024,unique_title,1
+Titan: The OceanGate Submersible Disaster,,,,no_imdb_film_match,0
+To Catch a Cheater,tt39398549,To Catch a Cheater,2026,unique_title,1
+To Catch a Killer,tt10275534,To Catch a Killer,2023,unique_title,1
+Tom and Jerry,tt1361336,Tom & Jerry,2021,vote_dominance_heuristic,4
+Top Gun: Maverick,tt1745960,Top Gun: Maverick,2022,unique_title,1
+Trainwreck: Balloon Boy,tt36856514,Trainwreck: Balloon Boy,2025,unique_title,1
+Trainwreck: Mayor of Mayhem,tt36856306,Trainwreck: Mayor of Mayhem,2025,unique_title,1
+Trainwreck: P.I. Moms,tt36856538,Trainwreck: P.I. Moms,2025,unique_title,1
+Trainwreck: Poop Cruise,tt36856455,Trainwreck: Poop Cruise,2025,unique_title,1
+Trainwreck: Storm Area 51,,,,no_imdb_film_match,0
+Trainwreck: The Astroworld Tragedy,tt36856278,Trainwreck: The Astroworld Tragedy,2025,unique_title,1
+Trainwreck: The Cult of American Apparel,tt36856482,Trainwreck: The Cult of American Apparel,2025,unique_title,1
+Trainwreck: The Real Project X,tt36856496,Trainwreck: The Real Project X,2025,unique_title,1
+Transformers,tt0418279,Transformers,2007,vote_dominance_heuristic,2
+Transformers: Rise of the Beasts,tt5090568,Transformers: Rise of the Beasts,2023,unique_title,1
+Trap,tt26753003,Trap,2024,vote_dominance_heuristic,15
+Trap House,tt10799690,Trap House,2025,vote_dominance_heuristic,5
+Trapped,,,,ambiguous_imdb_title,39
+Trial by Fire,tt3263946,Trial by Fire,2018,vote_dominance_heuristic,9
+Trigger Warning,tt5834874,Trigger Warning,2024,unique_title,1
+Troll 2,,,,ambiguous_imdb_title,3
+Trolls,tt1679335,Trolls,2016,unique_title,1
+Trolls Band Together,tt14362112,Trolls Band Together,2023,unique_title,1
+Trouble,,,,ambiguous_imdb_title,13
+Turbo,tt1860353,Turbo,2013,vote_dominance_heuristic,4
+Turning Point: Generation 9/11,tt44322266,Turning Point: Generation 9/11,2026,unique_title,1
+Twilight,tt1099212,Twilight,2008,vote_dominance_heuristic,14
+Tyler Perry's A Madea Christmas,,,,no_imdb_film_match,0
+Tyler Perry's The Single Moms Club,,,,no_imdb_film_match,0
+Tyson's Run,tt3580748,Tyson's Run,2022,unique_title,1
+UNABOMBER,tt6933238,Unabomber,2026,vote_dominance_heuristic,3
+Uglies,tt13186604,Uglies,2024,unique_title,1
+Ultraman: Rising,tt9471678,Ultraman: Rising,2024,unique_title,1
+Uncle Drew,tt7334528,Uncle Drew,2018,unique_title,1
+Under Paris,tt13964390,Under Paris,2024,unique_title,1
+Unfrosted,tt14914430,Unfrosted,2024,unique_title,1
+Unhinged,tt10059518,Unhinged,2020,vote_dominance_heuristic,8
+Unknown Number: The High School Catfish,tt37674426,Unknown Number: The High School Catfish,2025,unique_title,1
+Unthinkable,tt0914863,Unthinkable,2010,vote_dominance_heuristic,4
+Until Dawn,tt30955489,Until Dawn,2025,unique_title,1
+Untold Mr. T: I Pity The Fool,,,,no_imdb_film_match,0
+Untold Raygun: Breaking Badly,,,,no_imdb_film_match,0
+Untold: Jail Blazers,,,,no_imdb_film_match,0
+Untold: Sign Stealer,,,,no_imdb_film_match,0
+Untold: The Death & Life of Lamar Odom,,,,no_imdb_film_match,0
+Untold: The Fall of Favre,,,,no_imdb_film_match,0
+Untold: The Liver King,,,,no_imdb_film_match,0
+Untold: The Murder of Air McNair,,,,no_imdb_film_match,0
+Untold: The Shooting at Hawthorne Hill,,,,no_imdb_film_match,0
+Untold: The Testimony of Vince Young,,,,no_imdb_film_match,0
+Upgrade,tt6499752,Upgrade,2018,vote_dominance_heuristic,3
+Vacation,tt1524930,Vacation,2015,vote_dominance_heuristic,8
+Vanished into the Night,tt14034294,Vanished Into the Night,2024,unique_title,1
+Venom: The Last Dance,tt16366836,Venom: The Last Dance,2024,unique_title,1
+Voicemails for Isabelle,tt10375624,Voicemails for Isabelle,2026,unique_title,1
+Wake Up Dead Man: A Knives Out Mystery,,,,no_imdb_film_match,0
+Wanted,tt0493464,Wanted,2008,vote_dominance_heuristic,22
+Wanted Man,tt15791574,Wanted Man,2024,unique_title,1
+War Machine,,,,ambiguous_imdb_title,3
+Warcraft,tt0803096,Warcraft,2016,unique_title,1
+Watcher,tt12004038,Watcher,2022,vote_dominance_heuristic,2
+We're the Millers,tt1723121,We're the Millers,2013,unique_title,1
+Welcome Home Roscoe Jenkins,tt0494652,"Welcome Home, Roscoe Jenkins",2008,unique_title,1
+What Jennifer Did,tt31747163,What Jennifer Did,2024,unique_title,1
+What's Your Number?,tt0770703,What's Your Number?,2011,unique_title,1
+White Chicks,tt0381707,White Chicks,2004,unique_title,1
+Why Did I Get Married Again?,tt38061210,Why Did I Get Married Again?,2026,unique_title,1
+Wicked: For Good,tt19847976,Wicked: For Good,2025,unique_title,1
+Wind River,tt5362988,Wind River,2017,vote_dominance_heuristic,2
+Woman of the Hour,tt7737800,Woman of the Hour,2023,vote_dominance_heuristic,2
+Wonder,tt2543472,Wonder,2017,vote_dominance_heuristic,2
+Woody Woodpecker Goes to Camp,tt20221690,Woody Woodpecker Goes to Camp,2024,unique_title,1
+Wrath of Man,tt11083552,Wrath of Man,2021,unique_title,1
+Wrath of the Titans,tt1646987,Wrath of the Titans,2012,unique_title,1
+You Gotta Believe,tt15685360,You Gotta Believe,2024,unique_title,1
+Your Lucky Day,tt16424988,Your Lucky Day,2023,unique_title,1
+Zombieland: Double Tap,tt1560220,Zombieland: Double Tap,2019,unique_title,1
+aka Charlie Sheen,,,,no_imdb_film_match,0
+iHostage,tt31181421,iHostage,2025,unique_title,1
