@@ -184,3 +184,59 @@ olahraga, dan klip pendek), 14 entri archive yang tanggal tambahnya `Unknown` di
 
 Pada huruf `#0-9`, 70 dari 88 judul Only Movies Netflix berhasil dipetakan ke IMDb, tanpa satu pun judul non-film; sisanya
 sebagian besar klip pendek yang memang bukan film panjang di IMDb.
+
+
+## Popularity
+
+Sumber: [Netflix Top 10 — country charts](https://www.netflix.com/tudum/top10/united-states/films)
+dan [unduhan TSV resmi](https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv).
+Cakupan: **US, Films**, minggu berakhir 7 Jan 2024–20 Des 2026 (155 minggu).
+Data tingkat negara berisi peringkat, bukan jumlah penonton. Setiap minggu Senin–Minggu
+direpresentasikan interval `[week - 6 hari, week + 1 hari)`; ini validitas observasi
+mingguan, bukan peringkat harian. Riwayat popularitas tidak menggunakan `infinity`.
+
+### Menjalankan modul
+
+```bash
+make load-popularity             # langsung load CSV riil yang sudah disertakan
+make test-preprocess-popularity  # 10 unit test Python
+make test-popularity             # tes SQL (fixture sintetis, rollback)
+make demo-popularity             # load dan jalankan 5 contoh query SQL
+```
+
+Opsional, ulang preprocessing (dump IMDb akan diunduh bila belum ada):
+
+```bash
+make popularity
+# atau unduh TSV lengkap terbaru dan gunakan jendela waktu sendiri
+make popularity-data
+make popularity TOP10_RAW=data/raw/popularity/all-weeks-countries.tsv TOP10_FROM=2024-01-01 TOP10_TO=2026-12-20
+```
+
+`data/raw/popularity/us_films_2024_2026.tsv` adalah ekstrak dari unduhan Netflix, bukan
+data sintetis. Jika unduhan lengkap ditolak (HTTP 403), unduh melalui tombol download
+di Netflix Tudum, simpan sebagai TSV (tab-separated) dengan header yang sama.
+Snapshot IMDb dapat berubah pada pengunduhan ulang; CSV yang disertakan adalah hasil tetap
+dari sumber yang dicatat di `data/raw/popularity/source.json`.
+
+### Skema dan operasi
+
+`popularity_history(movie_id, rank, valid_from, valid_to, valid_period)` memakai DATE
+harian, kunci temporal `(movie_id, valid_period WITHOUT OVERLAPS)`, FK ke `movies`,
+dan constraint exclusion tambahan agar satu rank tidak diisi dua film pada waktu sama.
+Rank 1–10; interval finite dan non-empty. Tidak ada surrogate ID.
+
+| Operasi | Fungsi |
+|---|---|
+| Selection | `popularity_selection(from, to, max_rank)`: filter rank dan iriskan interval |
+| Projection | `popularity_projection(from, to, max_rank)`: hilangkan rank, gabungkan interval keanggotaan yang bertetangga |
+| Timeslice | `popularity_timeslice(date)`: relasi snapshot `(movie_id, rank)` |
+| Analisis periode | `popularity_top_period(from, to)`: durasi, rank terbaik, rata-rata tertimbang |
+
+Output preprocessing: `movies.csv`, `popularity_history.csv`, `rejected.csv`,
+`matches.csv` (audit pencocokan), dan `summary.json`.
+Dari 1.550 observasi, 1.344 berhasil dipetakan ke 626 film, 206 ditolak; 1.220 interval.
+Karena data Top 10 tidak menyertakan IMDb ID maupun tahun film, pencocokan judul dan
+dominasi vote adalah heuristik; hasil yang ambigu ditolak dan daftar matches untuk audit.
+Snapshot timeslice bisa memiliki kurang dari sepuluh peringkat karena pemetaan yang tidak lengkap,
+bukan karena Netflix tidak punya daftar Top 10 lengkap.
