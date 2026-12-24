@@ -1,0 +1,397 @@
+{
+  "source": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+  "archive_url_pattern": "https://web.archive.org/web/<wayback_timestamp>id_/https://datasets.imdbws.com/title.ratings.tsv.gz",
+  "films_requested": 3277,
+  "snapshots": [
+    {
+      "snapshot_date": "2018-03-25",
+      "wayback_timestamp": "20180325010105",
+      "sha256": "16accf7b084ab6ff9db12a434f9d454c9b7367d53e5c088cba2087764aba41e9",
+      "films_rated": 1841
+    },
+    {
+      "snapshot_date": "2018-06-30",
+      "wayback_timestamp": "20180630114959",
+      "sha256": "349d90e25b379dea0f0633869abd69d1323a0fe2fac0c7bb6ef67d3c99ab5ac9",
+      "films_rated": 1879
+    },
+    {
+      "snapshot_date": "2020-04-03",
+      "wayback_timestamp": "20200403054746",
+      "sha256": "2375b19019d8a2d1445c4916a24e4f08dedd4c20f467c78016d0daa0f6c2f03c",
+      "films_rated": 2256
+    },
+    {
+      "snapshot_date": "2020-07-17",
+      "wayback_timestamp": "20200717014855",
+      "sha256": "21ecbe073225bdbbf8089e3a04a15f4cb03cfbbc24f3eea3f46c32bbc918540b",
+      "films_rated": 2290
+    },
+    {
+      "snapshot_date": "2021-03-03",
+      "wayback_timestamp": "20210303061315",
+      "sha256": "a713a5cb4e52ba73846099c917dec6b01c2e6d16811206fbd7e589273f5816d9",
+      "films_rated": 2403
+    },
+    {
+      "snapshot_date": "2021-08-09",
+      "wayback_timestamp": "20210809100341",
+      "sha256": "0d489f33c57519c10e7e22eb277f2b47eefd277232684e8a2e9e91a0767d7a23",
+      "films_rated": 2495
+    },
+    {
+      "snapshot_date": "2021-10-09",
+      "wayback_timestamp": "20211009143159",
+      "sha256": "2698a33cbf2387e1f6746ad1684e18d0580d76d396f37adecc4bcf23df01a010",
+      "films_rated": 2536
+    },
+    {
+      "snapshot_date": "2022-02-22",
+      "wayback_timestamp": "20220222171301",
+      "sha256": "162bdd5be7b727d35aaf20bc2bd47d888ed6fcc52aa9272ffec031e4704767e1",
+      "films_rated": 2595
+    },
+    {
+      "snapshot_date": "2022-04-12",
+      "wayback_timestamp": "20220412015541",
+      "sha256": "6a15e82239da6cac175b5ffb6340e5f9de9d485b51f5e8298412b8a148a81de8",
+      "films_rated": 2621
+    },
+    {
+      "snapshot_date": "2022-05-05",
+      "wayback_timestamp": "20220505164220",
+      "sha256": "24b031b2186855988ad92973ef4be1836fe9b9dc265a732d3ab1d17f76a2ada2",
+      "films_rated": 2627
+    },
+    {
+      "snapshot_date": "2022-07-10",
+      "wayback_timestamp": "20220710162348",
+      "sha256": "eeed6901f4ccdcd2b0e8a04a20788794b97a6e1c3a05b06af9cf1c7e1cbbd814",
+      "films_rated": 2649
+    },
+    {
+      "snapshot_date": "2022-08-09",
+      "wayback_timestamp": "20220809171239",
+      "sha256": "984de993c12bf1cfe21d1dab48f99d864b733d9cada809fb55e61a3ad14d18d4",
+      "films_rated": 2660
+    },
+    {
+      "snapshot_date": "2022-09-01",
+      "wayback_timestamp": "20220901003407",
+      "sha256": "8301d7356b8ec305737f5d476c04f3fd2dbc7e26051dbaad2b531c15e783b9d1",
+      "films_rated": 2668
+    },
+    {
+      "snapshot_date": "2022-10-01",
+      "wayback_timestamp": "20221001003406",
+      "sha256": "47650ed346a7f7982813b3c29735fdb179cc7f0c93285b2e7c28c0d48322910b",
+      "films_rated": 2693
+    },
+    {
+      "snapshot_date": "2022-11-01",
+      "wayback_timestamp": "20221101013407",
+      "sha256": "0864d4f458871a13fed7c6e922c37eb28a410c1acfdb0b0cad036d940057e30b",
+      "films_rated": 2710
+    },
+    {
+      "snapshot_date": "2022-12-01",
+      "wayback_timestamp": "20221201013416",
+      "sha256": "8b53685812887b327042b0a79f34fe59b9fb39622a75efde6150d75ab88c9e3e",
+      "films_rated": 2723
+    },
+    {
+      "snapshot_date": "2023-01-02",
+      "wayback_timestamp": "20230102013406",
+      "sha256": "5bf27702181363f43dcdf8032b026af15429c853ffb68a0c19262b221b84824b",
+      "films_rated": 2735
+    },
+    {
+      "snapshot_date": "2023-02-01",
+      "wayback_timestamp": "20230201013406",
+      "sha256": "3bf76e6e7535fd04becdec79481eac1b23bb36fc6fc8ceb0873ae874522f4eef",
+      "films_rated": 2752
+    },
+    {
+      "snapshot_date": "2023-03-01",
+      "wayback_timestamp": "20230301013406",
+      "sha256": "ec9aa4b844ae7d827bf994e86f867b48f00fd180b4e4cf5d9af72101aeff9a4d",
+      "films_rated": 2759
+    },
+    {
+      "snapshot_date": "2023-04-01",
+      "wayback_timestamp": "20230401003412",
+      "sha256": "67399e2c375e5a385875c86d1dd8eb55800463491037394c1f10aa812438a310",
+      "films_rated": 2781
+    },
+    {
+      "snapshot_date": "2023-05-01",
+      "wayback_timestamp": "20230501003441",
+      "sha256": "683d276c0df4371324935cfcb6bba797934068a68e5d3bec7a3a61fd911b1d3d",
+      "films_rated": 2792
+    },
+    {
+      "snapshot_date": "2023-06-01",
+      "wayback_timestamp": "20230601003437",
+      "sha256": "2c7930f85b0a4ad106aab63bc0f5c98541f898ff18d2c29c75aceaca1aee025f",
+      "films_rated": 2806
+    },
+    {
+      "snapshot_date": "2023-07-01",
+      "wayback_timestamp": "20230701003403",
+      "sha256": "63799009fce5e3394aad75ca3eba96ad71595608cf010ba16d0b9f929d42a0f1",
+      "films_rated": 2820
+    },
+    {
+      "snapshot_date": "2023-08-01",
+      "wayback_timestamp": "20230801003404",
+      "sha256": "9a652a06023a1f0e6d9c46a9bc4611829c42f1e5ef85aaeac9fa8c1013eb6f31",
+      "films_rated": 2828
+    },
+    {
+      "snapshot_date": "2023-09-01",
+      "wayback_timestamp": "20230901003404",
+      "sha256": "5f37a8d3902c0aee913101d906c4a7205ae38d6484cb6952209cc939827536fc",
+      "films_rated": 2838
+    },
+    {
+      "snapshot_date": "2023-10-01",
+      "wayback_timestamp": "20231001003413",
+      "sha256": "42b939ad12a3427c66d687f1f0a17dbd7022c49fa517725456af8454b0ef812c",
+      "films_rated": 2868
+    },
+    {
+      "snapshot_date": "2023-11-01",
+      "wayback_timestamp": "20231101013406",
+      "sha256": "1f14152193ebd4fcc360d7bba13dbba990ae7ab3542d53865f60df21a094504f",
+      "films_rated": 2880
+    },
+    {
+      "snapshot_date": "2023-12-01",
+      "wayback_timestamp": "20231201013404",
+      "sha256": "6df219b2aa9366ec740f441db7a7481395178f298e0b222c4b0fc4a9c1c3830a",
+      "films_rated": 2897
+    },
+    {
+      "snapshot_date": "2024-01-01",
+      "wayback_timestamp": "20240101013405",
+      "sha256": "b017c0893891fa9b6868a7c5d845b66e9c43fd553ab8f79b459fe0e4fa13b3f8",
+      "films_rated": 2913
+    },
+    {
+      "snapshot_date": "2024-02-02",
+      "wayback_timestamp": "20240202013406",
+      "sha256": "14dbf0cc71e226eec3f42f88eaa3ac0b27f9110a0945966512805f456af58b2b",
+      "films_rated": 2930
+    },
+    {
+      "snapshot_date": "2024-03-02",
+      "wayback_timestamp": "20240302013405",
+      "sha256": "7f931f264f556e3ea3e17aca69b67519b1454a7ffe097f957d6eae421d709f2a",
+      "films_rated": 2941
+    },
+    {
+      "snapshot_date": "2024-04-01",
+      "wayback_timestamp": "20240401003404",
+      "sha256": "967a471d565de647cf4f225b06831bfc68d2d9ed608833f44f1b254f2b3fd280",
+      "films_rated": 2961
+    },
+    {
+      "snapshot_date": "2024-05-01",
+      "wayback_timestamp": "20240501003428",
+      "sha256": "c43dea31a880c286657ed765c2975fe514e8f865d6d8e17f966cb969f6ad417c",
+      "films_rated": 2972
+    },
+    {
+      "snapshot_date": "2024-06-04",
+      "wayback_timestamp": "20240604003404",
+      "sha256": "5968bffcf7e79d008d3faa079eaaecb31949d22df8134381158f834a95d99200",
+      "films_rated": 2986
+    },
+    {
+      "snapshot_date": "2024-07-01",
+      "wayback_timestamp": "20240701003404",
+      "sha256": "4a17c1799c2ed62161ac17d5c4463998360dd006b492dd220906207983498397",
+      "films_rated": 2999
+    },
+    {
+      "snapshot_date": "2024-08-01",
+      "wayback_timestamp": "20240801003404",
+      "sha256": "3ca2eaa011776fc18642abd54fafbaa9c93cd2ac42f64744c14880fc94724d07",
+      "films_rated": 3005
+    },
+    {
+      "snapshot_date": "2024-09-01",
+      "wayback_timestamp": "20240901003503",
+      "sha256": "bde67b74b3a80122a926754b2096e7c08e73745fc6a98aeb49e416014c1e44ff",
+      "films_rated": 3019
+    },
+    {
+      "snapshot_date": "2024-10-04",
+      "wayback_timestamp": "20241004003406",
+      "sha256": "3525d8e866604478ff1372d3bac6849511a2b4261d93f803d6fd2b60146aa1fe",
+      "films_rated": 3035
+    },
+    {
+      "snapshot_date": "2024-11-05",
+      "wayback_timestamp": "20241105013417",
+      "sha256": "d9eeb6452cba6605e910dd15202c47e5a5c35a4334d32587f296fc97a4ee43ea",
+      "films_rated": 3047
+    },
+    {
+      "snapshot_date": "2024-12-02",
+      "wayback_timestamp": "20241202013407",
+      "sha256": "d9d88803851d8c39005bc55384b9f729ca40b8e37ed5b0fe516b8a19ca2bc77f",
+      "films_rated": 3057
+    },
+    {
+      "snapshot_date": "2025-01-01",
+      "wayback_timestamp": "20250101013459",
+      "sha256": "a0bd1400dc46a6580b43cfc690f35789e75adac6616cdbfef7ea3e3babacdc49",
+      "films_rated": 3065
+    },
+    {
+      "snapshot_date": "2025-02-01",
+      "wayback_timestamp": "20250201013408",
+      "sha256": "7fac32d73f78e6304139971b5134063f6cd1fd0fd91d0092753665ea3e07b951",
+      "films_rated": 3074
+    },
+    {
+      "snapshot_date": "2025-03-01",
+      "wayback_timestamp": "20250301013406",
+      "sha256": "99bb55ec5348a2c29b087fa1a7bb97ca90d6f1dd09d773e0bd542c1199de3387",
+      "films_rated": 3083
+    },
+    {
+      "snapshot_date": "2025-04-01",
+      "wayback_timestamp": "20250401003414",
+      "sha256": "8f25c34849ba6e4ee3deb8227c7a4d1c8171d540e58a54f546df8189a04bba73",
+      "films_rated": 3089
+    },
+    {
+      "snapshot_date": "2025-05-01",
+      "wayback_timestamp": "20250501003454",
+      "sha256": "0e332f3a3c7f5601cb05db458e9c549939ae45c187b0470cdcb34819c64f9203",
+      "films_rated": 3096
+    },
+    {
+      "snapshot_date": "2025-06-01",
+      "wayback_timestamp": "20250601003412",
+      "sha256": "395da42bff92c033625e78a96916f46b17a14644afb4ae118733f982a7071495",
+      "films_rated": 3110
+    },
+    {
+      "snapshot_date": "2025-07-01",
+      "wayback_timestamp": "20250701003409",
+      "sha256": "f34ddf5a4cbffbed33d403243cf2627cc57c4bcdbf42263a4c59a256e263397f",
+      "films_rated": 3122
+    },
+    {
+      "snapshot_date": "2025-08-01",
+      "wayback_timestamp": "20250801003410",
+      "sha256": "82b468dce586c26bc43aa7edc6a47eebf2dd3997bc5a4caf8ebd33279ae653e4",
+      "films_rated": 3134
+    },
+    {
+      "snapshot_date": "2025-09-01",
+      "wayback_timestamp": "20250901003408",
+      "sha256": "0b1e046f6eda6babb9f689fa46b17b279c09a3c2257c50a247c8ff3d38301c7c",
+      "films_rated": 3147
+    },
+    {
+      "snapshot_date": "2025-10-01",
+      "wayback_timestamp": "20251001003407",
+      "sha256": "ff589b36358fa747d192652ce3206fe1628e40f7acf03db7f916654f480e76ea",
+      "films_rated": 3158
+    },
+    {
+      "snapshot_date": "2025-11-01",
+      "wayback_timestamp": "20251101013406",
+      "sha256": "f833ea81bb0a950f38e6d88d87c326260a599e6811e3d9e1febd3c2012a47778",
+      "films_rated": 3164
+    },
+    {
+      "snapshot_date": "2025-12-01",
+      "wayback_timestamp": "20251201013450",
+      "sha256": "cab470fdc02588ec971e7becab15e1e101e61e9a0233835c18f925e539533625",
+      "films_rated": 3174
+    },
+    {
+      "snapshot_date": "2026-01-01",
+      "wayback_timestamp": "20260101013405",
+      "sha256": "9c25fcd760cc162580a9c53339c3cea328cb1fe3c5a13cf14c548ed7ad65af62",
+      "films_rated": 3177
+    },
+    {
+      "snapshot_date": "2026-02-01",
+      "wayback_timestamp": "20260201013405",
+      "sha256": "a523570d74e8b78501e08a7bbfcde6b57daa5c79a2fe03e37310b189c787baac",
+      "films_rated": 3186
+    },
+    {
+      "snapshot_date": "2026-03-01",
+      "wayback_timestamp": "20260301013405",
+      "sha256": "3e45c65e1fe007ea6cffeccbca5af5588452904f64a6076cbb2a12e07df24cc8",
+      "films_rated": 3191
+    },
+    {
+      "snapshot_date": "2026-04-01",
+      "wayback_timestamp": "20260401003406",
+      "sha256": "1f2c54022101d3c4bace0a0470bec4bec1c814a6fda9162a0ef00bae30f8dde4",
+      "films_rated": 3195
+    },
+    {
+      "snapshot_date": "2026-05-01",
+      "wayback_timestamp": "20260501003408",
+      "sha256": "b84b5c4e21f043d8f9a91863ee88f210016245689e795a1ead4764fb1c843f11",
+      "films_rated": 3206
+    },
+    {
+      "snapshot_date": "2026-06-01",
+      "wayback_timestamp": "20260601003406",
+      "sha256": "4e4d451c880c6f0565b4fe6ad091197cfa7452296cf6154c2c64c83990d039d7",
+      "films_rated": 3212
+    },
+    {
+      "snapshot_date": "2026-07-01",
+      "wayback_timestamp": "20260701003410",
+      "sha256": "a6919a6c73ed31df4d1213a39d994a4a169addb4f941fd27e15003a273867ba5",
+      "films_rated": 3219
+    },
+    {
+      "snapshot_date": "2026-08-01",
+      "wayback_timestamp": "20260801003419",
+      "sha256": "d261142f0f574610470d75a5e7e2b125dca5c8ecb7ab6fc8d9054fdf0d608b7b",
+      "films_rated": 3224
+    },
+    {
+      "snapshot_date": "2026-09-01",
+      "wayback_timestamp": "20260901003415",
+      "sha256": "05fb48a0d2a7e138360b81b3c758f4cd32c390a8a4a8f23c135cd1b57178ed6a",
+      "films_rated": 3231
+    },
+    {
+      "snapshot_date": "2026-10-01",
+      "wayback_timestamp": "20261001003303",
+      "sha256": "7bc219554b25fc328793b4cbec63ae4cc2e8edb5b0681176fd9b65ceed6882fc",
+      "films_rated": 3236
+    },
+    {
+      "snapshot_date": "2026-11-01",
+      "wayback_timestamp": "20261101013411",
+      "sha256": "cc4a16aa98128ead1e6e81f0fe46745dbf46e4afd0361e22b3459e8462725aed",
+      "films_rated": 3243
+    },
+    {
+      "snapshot_date": "2026-12-01",
+      "wayback_timestamp": "20261201013410",
+      "sha256": "82c0c2ea24e067aa2a1e9a6d30a6a164784162a1269dc1a754ebcbc0dc2b2d4a",
+      "films_rated": 3252
+    },
+    {
+      "snapshot_date": "2026-12-24",
+      "wayback_timestamp": "20261224013503",
+      "sha256": "522e7c564dca68cc1a88e36f4ee3ca0dccfeebef882d0c6f6ce8abfaa5f93eca",
+      "films_rated": 3258
+    }
+  ]
+}
