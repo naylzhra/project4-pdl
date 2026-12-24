@@ -6,11 +6,15 @@ TOP10_URL = https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv
 TOP10_RAW ?= data/raw/popularity/us_films_2024_2026.tsv
 TOP10_FROM ?= 2024-01-01
 TOP10_TO ?= 2026-12-20
+FILMS = data/processed/availability/movies.csv data/processed/popularity/movies.csv
+RATING_FROM ?= 2018-01-01
+RATING_TO ?= 2026-12-24
 
 .PHONY: up down reset psql setup schema test-dml test \
         imdb-data availability preprocess-availability load-availability test-preprocess-availability \
         popularity-data popularity preprocess-popularity load-popularity test-preprocess-popularity \
-        test-popularity demo-popularity
+        test-popularity demo-popularity \
+        rating-data rating preprocess-rating load-rating test-preprocess-rating test-rating
 
 up:
 	docker compose up -d --wait
@@ -32,13 +36,15 @@ setup: up
 
 schema: setup
 	$(PSQL) -f /workspace/sql/01_availability/01_table.sql
+	$(PSQL) -f /workspace/sql/02_rating/01_table.sql
+	$(PSQL) -f /workspace/sql/02_rating/03_operations.sql
 	$(PSQL) -f /workspace/sql/03_popularity/01_table.sql
 	$(PSQL) -f /workspace/sql/03_popularity/03_operations.sql
 
 test-dml: schema
 	$(PSQL) -f /workspace/sql/tests/test_temporal_dml.sql
 
-test: test-preprocess-availability test-preprocess-popularity test-dml test-popularity
+test: test-preprocess-availability test-preprocess-rating test-preprocess-popularity test-dml test-rating test-popularity
 
 imdb-data: $(IMDB)/title.basics.tsv.gz $(IMDB)/title.ratings.tsv.gz
 
@@ -58,6 +64,26 @@ load-availability: schema
 
 test-preprocess-availability:
 	$(PY) -m unittest discover -s preprocessing/availability -p 'test_*.py' -v
+
+rating-data:
+	$(PY) preprocessing/rating/fetch_snapshots.py --movies $(FILMS) --out data/raw/rating \
+	    --from "$(RATING_FROM)" --to "$(RATING_TO)"
+
+preprocess-rating:
+	$(PY) preprocessing/rating/preprocess_rating.py --raw data/raw/rating/rating_snapshots.csv \
+	    --movies $(FILMS) --out data/processed/rating
+
+rating: preprocess-rating
+	$(MAKE) load-rating
+
+load-rating: schema
+	$(PSQL) -f /workspace/sql/02_rating/02_load.sql
+
+test-preprocess-rating:
+	$(PY) -m unittest discover -s preprocessing/rating -p 'test_*.py' -v
+
+test-rating: schema
+	$(PSQL) -f /workspace/sql/tests/test_rating.sql
 
 popularity-data:
 	mkdir -p data/raw/popularity

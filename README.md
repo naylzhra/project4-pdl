@@ -18,8 +18,9 @@ make up          # nyalakan PostgreSQL 18 (host port 5433, user/pass/db: pdl/pdl
 make setup       # btree_gist, tabel master movies, fungsi temporal DML
 make schema      # setup + semua tabel riwayat
 make test-dml    # tes INSERT/UPDATE/DELETE temporal (data sintetis, di-rollback)
-make test        # semua tes (preprocessing + DML)
+make test        # semua tes (preprocessing + SQL)
 make availability  # pipeline availability: IMDb dump, preprocessing, load
+make load-rating   # load riwayat rating yang sudah disertakan
 make psql        # shell psql interaktif
 make reset       # hapus volume database, mulai dari nol
 ```
@@ -33,7 +34,7 @@ Repo di-mount ke container pada `/workspace`, jadi file SQL dijalankan dengan
 docs/                         spesifikasi tugas
 sql/00_setup/                 extension, tabel master movies, fungsi temporal DML (dipakai semua tabel)
 sql/01_availability/          tabel availability_history + load data
-sql/02_rating/                tabel rating_history
+sql/02_rating/                tabel rating_history + load data + pencatatan perubahan + coalesce
 sql/03_popularity/            tabel popularity_history
 sql/04_integration/           operasi lintas tabel
 sql/tests/                    tes
@@ -184,6 +185,95 @@ olahraga, dan klip pendek), 14 entri archive yang tanggal tambahnya `Unknown` di
 
 Pada huruf `#0-9`, 70 dari 88 judul Only Movies Netflix berhasil dipetakan ke IMDb, tanpa satu pun judul non-film; sisanya
 sebagian besar klip pendek yang memang bukan film panjang di IMDb.
+
+
+## Rating
+
+### Tabel `rating_history`
+
+| Kolom | Tipe | Keterangan |
+|---|---|---|
+| `movie_id` | `TEXT` FK → `movies` | IMDb tconst |
+| `rating` | `NUMERIC(3,1)` | rata-rata rating IMDb, 1–10 |
+| `valid_from` | `DATE` | hari pertama nilai berlaku (inklusif) |
+| `valid_to` | `DATE` | akhir periode (eksklusif), `infinity` = rating terkini |
+| `valid_period` | `DATERANGE` (generated) | `[valid_from, valid_to)` |
+
+Constraint: satu film punya paling banyak satu rating pada satu tanggal (`WITHOUT OVERLAPS`), dan
+dua periode bersebelahan tidak boleh bernilai sama (`EXCLUDE ... WITH -|-`, deferrable), sehingga
+tabel selalu ter-*coalesce*.
+
+### Data & preprocessing
+
+[IMDb Non-Commercial Datasets](https://developer.imdb.com/non-commercial-datasets/) hanya memuat
+rating **saat ini**. Riwayatnya disusun dari salinan `title.ratings.tsv.gz` yang diarsipkan
+[Wayback Machine](https://web.archive.org/web/2018*/https://datasets.imdbws.com/title.ratings.tsv.gz):
+arsip pertama yang dapat dipakai pada tiap bulan, ditambah arsip terbaru. Film yang diambil adalah
+film pada modul availability dan popularity, dicocokkan langsung dengan `tconst`.
+
+```bash
+make load-rating             # langsung load CSV yang sudah disertakan
+make rating                  # ulang preprocessing dari rating_snapshots.csv, lalu load
+make rating-data             # opsional: unduh ulang arsip (sekitar 450 MB; file yang sudah ada dilewati)
+make test-preprocess-rating  # 11 unit test Python
+make test-rating             # tes SQL (data sintetis, rollback)
+```
+
+#### Pemetaan valid time
+
+- Rating pada satu snapshot dianggap berlaku sampai snapshot berikutnya:
+  `[snapshot, snapshot berikutnya)`. Tanggal perubahan yang sebenarnya di antara dua snapshot tidak
+  diketahui.
+- Masa berlaku itu dibatasi **100 hari**. Jika snapshot berikutnya lebih lama dari itu, sisanya
+  dibiarkan kosong (rating tidak diketahui), bukan diisi dengan rating lama.
+- Rating pada snapshot terbaru dicatat sampai `infinity`.
+- Film yang tidak ada pada suatu snapshot tidak punya rating pada periode itu.
+- Periode bersebelahan dengan rating sama digabung (coalesce).
+
+#### Cakupan
+
+Arsip dataset ini baru ada sejak 25 Maret 2018, sehingga riwayat sebelum tanggal itu tidak tersedia.
+
+| Tahun | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|---|
+| Snapshot | 2 | 0 | 2 | 3 | 9 | 12 | 12 | 12 | 13 |
+
+Periode tanpa data untuk semua film: 8 Okt 2018–2 Apr 2020, 12–16 Jul 2020, 25 Okt 2020–2 Mar 2021,
+11 Jun–8 Agu 2021, dan 17 Jan–21 Feb 2022.
+
+#### Output
+
+| File | Isi |
+|---|---|
+| `data/raw/rating/rating_snapshots.csv` | `snapshot_date,movie_id,rating,num_votes`, ekstrak dari arsip |
+| `data/raw/rating/source.json` | timestamp Wayback dan SHA-256 setiap arsip |
+| `data/processed/rating/movies.csv` | `movie_id,title,release_year,netflix_id` |
+| `data/processed/rating/rating_history.csv` | `movie_id,rating,valid_from,valid_to` |
+| `data/processed/rating/rejected.csv` | film tanpa rating di semua snapshot |
+| `data/processed/rating/summary.json` | statistik dan periode tanpa data |
+
+Hasil saat ini: 65 snapshot, 188.513 observasi → **3.258 film, 23.605 periode**; 2.649 film pernah
+berubah rating, dan 19 film tidak punya rating di snapshot mana pun.
+
+### Operasi
+
+| Fungsi | Semantik |
+|---|---|
+| `rating_record(movie_id, rating, tanggal)` | catat rating yang teramati mulai `tanggal`: periode lama ditutup jika nilainya berubah, tidak ada baris baru jika sama. Ditolak jika mendahului riwayat yang sudah tercatat; koreksi masa lalu memakai `vt_update` |
+| `rating_coalesce(tabel)` | COALESCE: gabungkan periode yang overlap/bersebelahan dengan film dan rating sama, dari tabel atau view mana pun yang berkolom `movie_id, rating, valid_from, valid_to`. Tabel sumber tidak diubah |
+| `rating_at_least(min, from, to)` | periode maksimal selama film punya rating ≥ `min`; kolom rating dibuang, lalu hasilnya di-coalesce |
+
+`rating_coalesce` menggabungkan hasil query atau data mentah tanpa mengubahnya, sedangkan
+`vt_coalesce` memperbarui tabel riwayat di tempat dan dipakai otomatis oleh `vt_update`.
+
+Tabel `rating_history` sudah ter-coalesce, tetapi hasil proyeksinya belum tentu. Rating 7,0 lalu 7,2
+adalah dua baris, padahal sama-sama memenuhi "rating ≥ 7". Tanpa coalesce, lama periodenya terhitung
+terlalu pendek:
+
+```sql
+SELECT rating_record('tt0111161', 9.3, '2027-01-01');
+SELECT * FROM rating_at_least(8, '2022-07-01', '2026-12-25');
+```
 
 
 ## Popularity
