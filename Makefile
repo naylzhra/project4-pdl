@@ -10,11 +10,12 @@ FILMS = data/processed/availability/movies.csv data/processed/popularity/movies.
 RATING_FROM ?= 2018-01-01
 RATING_TO ?= 2026-12-24
 
-.PHONY: up down reset psql setup schema test-dml test \
+.PHONY: up down reset psql setup schema test-dml test test-integration \
         imdb-data availability preprocess-availability load-availability test-preprocess-availability \
         popularity-data popularity preprocess-popularity load-popularity test-preprocess-popularity \
         test-popularity demo-popularity \
-        rating-data rating preprocess-rating load-rating test-preprocess-rating test-rating
+        rating-data rating preprocess-rating load-rating test-preprocess-rating test-rating \
+        demo-integration
 
 up:
 	docker compose up -d --wait
@@ -40,11 +41,12 @@ schema: setup
 	$(PSQL) -f /workspace/sql/02_rating/03_operations.sql
 	$(PSQL) -f /workspace/sql/03_popularity/01_table.sql
 	$(PSQL) -f /workspace/sql/03_popularity/03_operations.sql
+	$(PSQL) -f /workspace/sql/04_integration/01_operations.sql
 
 test-dml: schema
 	$(PSQL) -f /workspace/sql/tests/test_temporal_dml.sql
 
-test: test-preprocess-availability test-preprocess-rating test-preprocess-popularity test-dml test-rating test-popularity
+test: test-preprocess-availability test-preprocess-rating test-preprocess-popularity test-dml test-rating test-popularity test-integration
 
 imdb-data: $(IMDB)/title.basics.tsv.gz $(IMDB)/title.ratings.tsv.gz
 
@@ -109,3 +111,10 @@ test-popularity: schema
 
 demo-popularity: load-popularity
 	$(PSQL) -f /workspace/sql/03_popularity/04_queries.sql
+
+test-integration: schema
+	$(PSQL) -f /workspace/sql/tests/test_integration.sql
+
+demo-integration: load-availability load-rating load-popularity
+	$(PSQL) -f /workspace/sql/04_integration/02_queries.sql
+
