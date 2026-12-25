@@ -21,6 +21,7 @@ make test-dml    # tes INSERT/UPDATE/DELETE temporal (data sintetis, di-rollback
 make test        # semua tes (preprocessing + SQL)
 make availability  # pipeline availability: IMDb dump, preprocessing, load
 make load-rating   # load riwayat rating yang sudah disertakan
+make generate-genres # buat pemetaan genre dari IMDb untuk query genre
 make psql        # shell psql interaktif
 make reset       # hapus volume database, mulai dari nol
 ```
@@ -36,7 +37,7 @@ sql/00_setup/                 extension, tabel master movies, fungsi temporal DM
 sql/01_availability/          tabel availability_history + load data
 sql/02_rating/                tabel rating_history + load data + pencatatan perubahan + coalesce
 sql/03_popularity/            tabel popularity_history
-sql/04_integration/           operasi lintas tabel
+sql/04_integration/           pemetaan genre, operasi temporal, dan query integrasi
 sql/tests/                    tes
 preprocessing/<sumber>/       script preprocessing + unit test
 data/raw/<sumber>/            data mentah (dump IMDb besar di-gitignore)
@@ -330,3 +331,25 @@ Karena data Top 10 tidak menyertakan IMDb ID maupun tahun film, pencocokan judul
 dominasi vote adalah heuristik; hasil yang ambigu ditolak dan daftar matches untuk audit.
 Snapshot timeslice bisa memiliki kurang dari sepuluh peringkat karena pemetaan yang tidak lengkap,
 bukan karena Netflix tidak punya daftar Top 10 lengkap.
+
+## Temporal Integration
+
+Modul anggota 4 mengintegrasikan availability, rating, dan popularity untuk
+analisis tiga tahun (`2024-01-01` sampai `2026-12-25`):
+
+1. Film Netflix dengan rating rendah tetapi sangat populer.
+2. Film terpopuler dengan rating di atas 9.
+3. Film dengan rating tertinggi tetapi tidak pernah masuk Top 10.
+4. Top 5 genre dengan rating rata-rata tertinggi.
+5. Top 5 genre dengan popularity tertinggi.
+
+Query genre memakai pemetaan `movie_genres` dari IMDb `title.basics`.
+Pemetaan dibuat dari data `movies.csv` yang sudah ada:
+
+```bash
+make generate-genres
+make demo-integration
+```
+
+`make demo-integration` memuat ketiga dataset dan pemetaan genre, lalu
+menjalankan lima query integrasi pada [04_queries.sql](sql/04_integration/04_queries.sql).

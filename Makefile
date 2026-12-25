@@ -15,7 +15,7 @@ RATING_TO ?= 2026-12-24
         popularity-data popularity preprocess-popularity load-popularity test-preprocess-popularity \
         test-popularity demo-popularity \
         rating-data rating preprocess-rating load-rating test-preprocess-rating test-rating \
-        demo-integration
+        generate-genres load-genres demo-integration
 
 up:
 	docker compose up -d --wait
@@ -36,12 +36,13 @@ setup: up
 	$(PSQL) -f /workspace/sql/00_setup/02_temporal_dml.sql
 
 schema: setup
+	$(PSQL) -f /workspace/sql/04_integration/01_genres.sql
 	$(PSQL) -f /workspace/sql/01_availability/01_table.sql
 	$(PSQL) -f /workspace/sql/02_rating/01_table.sql
 	$(PSQL) -f /workspace/sql/02_rating/03_operations.sql
 	$(PSQL) -f /workspace/sql/03_popularity/01_table.sql
 	$(PSQL) -f /workspace/sql/03_popularity/03_operations.sql
-	$(PSQL) -f /workspace/sql/04_integration/01_operations.sql
+	$(PSQL) -f /workspace/sql/04_integration/03_operations.sql
 
 test-dml: schema
 	$(PSQL) -f /workspace/sql/tests/test_temporal_dml.sql
@@ -115,6 +116,17 @@ demo-popularity: load-popularity
 test-integration: schema
 	$(PSQL) -f /workspace/sql/tests/test_integration.sql
 
-demo-integration: load-availability load-rating load-popularity
-	$(PSQL) -f /workspace/sql/04_integration/02_queries.sql
+generate-genres: $(IMDB)/title.basics.tsv.gz
+	$(PY) preprocessing/integration/build_genres.py \
+	    --imdb-basics $(IMDB)/title.basics.tsv.gz \
+	    --movies data/processed/availability/movies.csv \
+	             data/processed/rating/movies.csv \
+	             data/processed/popularity/movies.csv \
+	    --out data/processed/integration/movie_genres.csv
+
+load-genres: schema
+	$(PSQL) -f /workspace/sql/04_integration/02_load_genres.sql
+
+demo-integration: load-availability load-rating load-popularity load-genres
+	$(PSQL) -f /workspace/sql/04_integration/04_queries.sql
 
