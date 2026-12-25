@@ -355,4 +355,4 @@ make demo-integration
 ```
 
 `make demo-integration` memuat ketiga dataset dan pemetaan genre, lalu
-menjalankan lima query integrasi pada [04_queries.sql](sql/04_integration/04_queries.sql).
+menjalankan tujuh query integrasi pada [04_queries.sql](sql/04_integration/04_queries.sql).
