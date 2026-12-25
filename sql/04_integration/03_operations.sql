@@ -55,8 +55,8 @@ $$;
 
 
 -- Temporal UNION: normalize the three histories to (movie_id, period, source),
--- union the normalized tuples, then merge overlapping/adjacent periods.
--- The source array identifies every source participating in each merged period.
+-- merge overlapping/adjacent coverage, and split at source boundaries.
+-- The source array identifies every source that covers each exact period.
 CREATE OR REPLACE FUNCTION integration_temporal_union(p_from DATE, p_to DATE)
 RETURNS TABLE (
     movie_id TEXT,
@@ -92,6 +92,27 @@ LANGUAGE sql STABLE AS $$
         SELECT m.movie_id, x.period
         FROM merged m
         CROSS JOIN LATERAL unnest(m.periods) AS x(period)
+    ), boundaries AS (
+        SELECT movie_id, lower(period) AS boundary
+        FROM source_periods
+        UNION
+        SELECT movie_id, upper(period)
+        FROM source_periods
+    ), atomic AS (
+        SELECT movie_id,
+               daterange(
+                   boundary,
+                   lead(boundary) OVER (
+                       PARTITION BY movie_id ORDER BY boundary
+                   ),
+                   '[)'
+               ) AS period
+        FROM boundaries
+    ), exact_parts AS (
+        SELECT p.movie_id, p.period * a.period AS period
+        FROM parts p
+        JOIN atomic a USING (movie_id)
+        WHERE p.period && a.period
     )
     SELECT p.movie_id,
            lower(p.period),
@@ -100,11 +121,11 @@ LANGUAGE sql STABLE AS $$
                 SELECT s.source
                 FROM source_periods s
                 WHERE s.movie_id = p.movie_id
-                AND s.period && p.period
+                AND s.period @> p.period
                 GROUP BY s.source
                 ORDER BY s.source
            )
-      FROM parts p
+      FROM exact_parts p
      ORDER BY p.movie_id, lower(p.period);
 $$;
 

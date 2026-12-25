@@ -42,14 +42,25 @@ BEGIN
     END IF;
     RAISE NOTICE 'PASS: temporal JOIN';
 
-    IF NOT EXISTS (
-        SELECT 1
-        FROM integration_temporal_union('2025-01-01', '2025-02-01')
-        WHERE movie_id = 'tt99999993'
-        AND valid_from = '2025-01-01'
-        AND valid_to = '2025-02-01'
-        AND sources = ARRAY['availability', 'popularity', 'rating']
-    ) THEN
+    IF (SELECT count(*) FROM integration_temporal_union(
+            '2025-01-01', '2025-02-01'
+        ) WHERE movie_id = 'tt99999993') <> 5
+       OR NOT EXISTS (
+           SELECT 1
+             FROM integration_temporal_union('2025-01-01', '2025-02-01')
+            WHERE movie_id = 'tt99999993'
+              AND valid_from = '2025-01-12'
+              AND valid_to = '2025-01-20'
+              AND sources = ARRAY['availability', 'popularity', 'rating']
+       )
+       OR NOT EXISTS (
+           SELECT 1
+             FROM integration_temporal_union('2025-01-01', '2025-02-01')
+            WHERE movie_id = 'tt99999993'
+              AND valid_from = '2025-01-01'
+              AND valid_to = '2025-01-10'
+              AND sources = ARRAY['availability']
+       ) THEN
         RAISE EXCEPTION 'FAIL: temporal UNION';
     END IF;
     RAISE NOTICE 'PASS: temporal UNION';

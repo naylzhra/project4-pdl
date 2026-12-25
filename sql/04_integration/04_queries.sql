@@ -298,3 +298,46 @@ ORDER BY r.average_rating DESC,
     a.available_days DESC,
     a.genre
 LIMIT 10;
+
+\echo '6. Film dengan bukti lengkap availability, rating, dan Top 10'
+WITH complete_coverage AS (
+    SELECT movie_id,
+           valid_from,
+           valid_to,
+           valid_to - valid_from AS coverage_days
+    FROM integration_temporal_union(
+        '2024-01-01', '2026-12-25'
+    )
+    WHERE sources @> ARRAY['availability', 'rating', 'popularity']
+)
+SELECT m.title,
+       count(*) AS complete_periods,
+       sum(c.coverage_days) AS complete_days,
+       min(c.valid_from) AS first_complete_from,
+       max(c.valid_to) AS last_complete_to
+FROM complete_coverage c
+JOIN movies m ON m.movie_id = c.movie_id
+GROUP BY c.movie_id, m.title
+ORDER BY complete_days DESC, complete_periods DESC, m.title
+LIMIT 20;
+
+\echo '7. Film tersedia di luar periode berating >= 7 dan masuk Top 10'
+WITH not_qualified AS (
+    SELECT movie_id,
+           valid_from,
+           valid_to,
+           valid_to - valid_from AS available_days
+    FROM integration_set_difference(
+        '2024-01-01', '2026-12-25', 7, 10
+    )
+)
+SELECT m.title,
+       count(*) AS available_periods,
+       sum(n.available_days) AS available_without_qualification_days,
+       min(n.valid_from) AS first_period,
+       max(n.valid_to) AS last_period
+FROM not_qualified n
+JOIN movies m ON m.movie_id = n.movie_id
+GROUP BY n.movie_id, m.title
+ORDER BY available_without_qualification_days DESC, m.title
+LIMIT 20;

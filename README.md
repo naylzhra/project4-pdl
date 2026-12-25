@@ -342,6 +342,9 @@ analisis tiga tahun (`2024-01-01` sampai `2026-12-25`):
 3. Film dengan rating tertinggi tetapi tidak pernah masuk Top 10.
 4. Top 5 genre dengan rating rata-rata tertinggi.
 5. Top 5 genre dengan popularity tertinggi.
+6. Film dengan bukti lengkap availability, rating, dan Top 10 (temporal UNION).
+7. Film yang tersedia tetapi tidak sekaligus berating ≥7 dan masuk Top 10
+   (temporal SET DIFFERENCE).
 
 Query genre memakai pemetaan `movie_genres` dari IMDb `title.basics`.
 Pemetaan dibuat dari data `movies.csv` yang sudah ada:
