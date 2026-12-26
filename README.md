@@ -181,10 +181,14 @@ Archive dan catalog tidak membedakan film dan serial, sehingga jenis judul diten
 | `rejected.csv` | setiap judul/entri yang dibuang beserta alasannya |
 | `summary.json` | statistik per langkah, cakupan bulan/huruf, error & warning |
 
-Hasil saat ini (archive Jan 2024–Des 2026 s.d. 18 Des, 56 halaman; catalog 19 Des 2026 baru bagian `#0-9`):
-4.738 entri archive + 130 judul catalog → **2.991 film, 3.620 periode, 70 masih tersedia**. Dibuang:
-466 serial/special/bukan film, 716 tidak cocok/ambigu di IMDb (sebagian besar serial, siaran
-olahraga, dan klip pendek), 16 entri archive yang tanggal tambahnya `Unknown` di situs.
+Hasil saat ini (archive Jan 2014–Des 2026 s.d. 18 Des lengkap, 156 bulan dalam 319 halaman; catalog
+19 Des 2026 baru bagian `#0-9`): 27.821 entri archive + 130 judul catalog → **10.689 film,
+14.946 periode, 70 masih tersedia**, dengan tanggal ditambahkan paling awal 15 Sep 2014. Dibuang:
+1.962 serial/special/bukan film, 3.161 tidak cocok/ambigu di IMDb (sebagian besar serial, siaran
+olahraga, dan klip pendek), 7.130 entri archive yang tanggal tambahnya `Unknown` di situs, 3 entri
+yang formatnya tidak dikenali, dan 2 entri duplikat. Hampir semua tanggal `Unknown` berasal dari
+archive lama (2014: 921, 2015: 3.570, 2016: 1.670, 2017: 524, 2018: 246, 2019 ke atas: 199), sehingga
+riwayat 2014–2016 jauh kurang lengkap dibanding tahun-tahun berikutnya.
 
 Pada huruf `#0-9`, 70 dari 88 judul Only Movies Netflix berhasil dipetakan ke IMDb, tanpa satu pun judul non-film; sisanya
 sebagian besar klip pendek yang memang bukan film panjang di IMDb.
@@ -236,7 +240,9 @@ dengan contoh per relasi, lalu secara exhaustive pada semua pasangan dari 27 int
 `relation(a, b)`, dan hasilnya konsisten dengan operator range PostgreSQL. Query periode diuji pada
 film sintetis, termasuk batas *closed-open* dan efek `vt_insert`/`vt_delete`.
 
-Pada data riil, ke-13 relasi muncul di antara 6,5 juta pasangan periode film berbeda.
+Pada data riil, ke-13 relasi muncul di antara 111,7 juta pasangan periode film berbeda, dari
+`before`/`after` (82,3 juta) sampai `equals` (45.002 pasangan, film yang ditambahkan dan dihapus pada
+hari yang sama).
 [`04_queries.sql`](sql/01_availability/04_queries.sql) (`make demo-availability`) berisi 7 contoh:
 timeslice, film per relasi Allen terhadap Desember 2025, film yang tersedia sepanjang Desember lalu
 dihapus, periode tersingkat di 2025, satu pasangan film nyata per relasi, jumlah pasangan per relasi,
