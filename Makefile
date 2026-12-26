@@ -74,9 +74,6 @@ test-preprocess-availability:
 test-availability: schema
 	$(PSQL) -f /workspace/sql/tests/test_availability.sql
 
-archive-pages:
-	$(PY) preprocessing/availability/save_archive.py --from $(ARCHIVE_FROM) --to $(ARCHIVE_TO) \
-	    $(if $(BROWSER),--browser "$(BROWSER)")
 
 demo-availability: load-availability
 	$(PSQL) -f /workspace/sql/01_availability/04_queries.sql
