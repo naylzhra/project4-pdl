@@ -12,6 +12,7 @@ RATING_TO ?= 2026-12-24
 
 .PHONY: up down reset psql setup schema test-dml test test-integration \
         imdb-data availability preprocess-availability load-availability test-preprocess-availability \
+        test-availability demo-availability archive-pages \
         popularity-data popularity preprocess-popularity load-popularity test-preprocess-popularity \
         test-popularity demo-popularity \
         rating-data rating preprocess-rating load-rating test-preprocess-rating test-rating \
@@ -34,10 +35,12 @@ setup: up
 	$(PSQL) -f /workspace/sql/00_setup/00_extensions.sql
 	$(PSQL) -f /workspace/sql/00_setup/01_movies.sql
 	$(PSQL) -f /workspace/sql/00_setup/02_temporal_dml.sql
+	$(PSQL) -f /workspace/sql/00_setup/03_allen.sql
 
 schema: setup
 	$(PSQL) -f /workspace/sql/04_integration/01_genres.sql
 	$(PSQL) -f /workspace/sql/01_availability/01_table.sql
+	$(PSQL) -f /workspace/sql/01_availability/03_operations.sql
 	$(PSQL) -f /workspace/sql/02_rating/01_table.sql
 	$(PSQL) -f /workspace/sql/02_rating/03_operations.sql
 	$(PSQL) -f /workspace/sql/03_popularity/01_table.sql
@@ -47,7 +50,7 @@ schema: setup
 test-dml: schema
 	$(PSQL) -f /workspace/sql/tests/test_temporal_dml.sql
 
-test: test-preprocess-availability test-preprocess-rating test-preprocess-popularity test-dml test-rating test-popularity test-integration
+test: test-preprocess-availability test-preprocess-rating test-preprocess-popularity test-dml test-availability test-rating test-popularity test-integration
 
 imdb-data: $(IMDB)/title.basics.tsv.gz $(IMDB)/title.ratings.tsv.gz
 
@@ -67,6 +70,16 @@ load-availability: schema
 
 test-preprocess-availability:
 	$(PY) -m unittest discover -s preprocessing/availability -p 'test_*.py' -v
+
+test-availability: schema
+	$(PSQL) -f /workspace/sql/tests/test_availability.sql
+
+archive-pages:
+	$(PY) preprocessing/availability/save_archive.py --from $(ARCHIVE_FROM) --to $(ARCHIVE_TO) \
+	    $(if $(BROWSER),--browser "$(BROWSER)")
+
+demo-availability: load-availability
+	$(PSQL) -f /workspace/sql/01_availability/04_queries.sql
 
 rating-data:
 	$(PY) preprocessing/rating/fetch_snapshots.py --movies $(FILMS) --out data/raw/rating \

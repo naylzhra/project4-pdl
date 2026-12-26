@@ -15,11 +15,13 @@ Kebutuhan: Docker Desktop, `make`, Python 3.9+ (hanya standard library).
 
 ```bash
 make up          # nyalakan PostgreSQL 18 (host port 5433, user/pass/db: pdl/pdl/netflix_temporal)
-make setup       # btree_gist, tabel master movies, fungsi temporal DML
+make setup       # btree_gist, tabel master movies, fungsi temporal DML, predikat Allen
 make schema      # setup + semua tabel riwayat
 make test-dml    # tes INSERT/UPDATE/DELETE temporal (data sintetis, di-rollback)
 make test        # semua tes (preprocessing + SQL)
 make availability  # pipeline availability: IMDb dump, preprocessing, load
+make test-availability # tes predikat Allen dan query availability (data sintetis, di-rollback)
+make demo-availability # load dan jalankan 7 contoh query availability
 make load-rating   # load riwayat rating yang sudah disertakan
 make generate-genres # buat pemetaan genre dari IMDb untuk query genre
 make psql        # shell psql interaktif
@@ -33,8 +35,8 @@ Repo di-mount ke container pada `/workspace`, jadi file SQL dijalankan dengan
 
 ```
 docs/                         spesifikasi tugas
-sql/00_setup/                 extension, tabel master movies, fungsi temporal DML (dipakai semua tabel)
-sql/01_availability/          tabel availability_history + load data
+sql/00_setup/                 extension, tabel master movies, fungsi temporal DML dan predikat Allen (dipakai semua tabel)
+sql/01_availability/          tabel availability_history + load data + query periode
 sql/02_rating/                tabel rating_history + load data + pencatatan perubahan + coalesce
 sql/03_popularity/            tabel popularity_history
 sql/04_integration/           pemetaan genre, operasi temporal, dan query integrasi
@@ -179,13 +181,66 @@ Archive dan catalog tidak membedakan film dan serial, sehingga jenis judul diten
 | `rejected.csv` | setiap judul/entri yang dibuang beserta alasannya |
 | `summary.json` | statistik per langkah, cakupan bulan/huruf, error & warning |
 
-Hasil saat ini (archive Jan–Des 2026 lengkap s.d. 18 Des; catalog 19 Des 2026 baru bagian `#0-9`):
-1.646 entri archive + 130 judul catalog → **1.270 film, 1.303 periode, 70 masih tersedia**. Dibuang:
-183 serial/special/bukan film, 267 tidak cocok/ambigu di IMDb (sebagian besar serial, siaran
-olahraga, dan klip pendek), 14 entri archive yang tanggal tambahnya `Unknown` di situs.
+Hasil saat ini (archive Jan 2024–Des 2026 s.d. 18 Des, 56 halaman; catalog 19 Des 2026 baru bagian `#0-9`):
+4.738 entri archive + 130 judul catalog → **2.991 film, 3.620 periode, 70 masih tersedia**. Dibuang:
+466 serial/special/bukan film, 716 tidak cocok/ambigu di IMDb (sebagian besar serial, siaran
+olahraga, dan klip pendek), 16 entri archive yang tanggal tambahnya `Unknown` di situs.
 
 Pada huruf `#0-9`, 70 dari 88 judul Only Movies Netflix berhasil dipetakan ke IMDb, tanpa satu pun judul non-film; sisanya
 sebagian besar klip pendek yang memang bukan film panjang di IMDb.
+
+### Allen's 13 Interval Relationships
+
+Predikat di [`sql/00_setup/03_allen.sql`](sql/00_setup/03_allen.sql) menerima dua `daterange`, sehingga
+berlaku untuk kolom `valid_period` tabel riwayat mana pun. Dengan interval *closed-open*
+`a = [a⁻, a⁺)` dan `b = [b⁻, b⁺)`:
+
+| Predikat | Syarat | Invers |
+|---|---|---|
+| `allen_before(a, b)` | `a⁺ < b⁻` (ada jeda minimal satu hari) | `allen_after` |
+| `allen_meets(a, b)` | `a⁺ = b⁻` (b dimulai tepat pada hari pertama a tidak berlaku) | `allen_met_by` |
+| `allen_overlaps(a, b)` | `a⁻ < b⁻ < a⁺ < b⁺` | `allen_overlapped_by` |
+| `allen_starts(a, b)` | `a⁻ = b⁻`, `a⁺ < b⁺` | `allen_started_by` |
+| `allen_during(a, b)` | `a⁻ > b⁻`, `a⁺ < b⁺` | `allen_contains` |
+| `allen_finishes(a, b)` | `a⁻ > b⁻`, `a⁺ = b⁺` | `allen_finished_by` |
+| `allen_equals(a, b)` | `a⁻ = b⁻`, `a⁺ = b⁺` | `allen_equals` |
+
+`allen_relation(a, b)` mengembalikan nama satu-satunya relasi yang berlaku, dan `allen_inverse(nama)`
+inversnya. `infinity` diperlakukan sebagai nilai batas biasa: dua film yang sama-sama masih tersedia
+berelasi `finishes`/`finished_by`/`equals`. Range kosong atau tanpa batas (`NULL`) tidak punya relasi.
+Karena `availability_history` selalu ter-*coalesce*, dua periode film yang **sama** tidak pernah
+berelasi `meets` atau overlap: periode yang bersambung sudah digabung menjadi satu.
+
+Pemetaan ke operator range PostgreSQL: `<<` = before ∪ meets, `>>` = after ∪ met_by,
+`-|-` = meets ∪ met_by, `&&` = 9 relasi yang beririsan, `<@` = starts ∪ during ∪ finishes ∪ equals,
+`@>` = inversnya.
+
+### Query periode
+
+| Fungsi | Semantik |
+|---|---|
+| `availability_on(tanggal)` | film yang tersedia pada satu tanggal |
+| `availability_in_period(from, to)` | film yang tersedia minimal satu hari dalam `[from,to)`: periode asli, periode yang dipotong ke jendela, jumlah hari, dan relasi Allen periode terhadap jendela |
+| `availability_throughout(from, to)` | film yang tersedia setiap hari dalam `[from,to)` (relasi `equals`, `contains`, `started_by`, `finished_by`) |
+| `availability_relations(film_a, film_b)` | relasi Allen setiap pasangan periode dua film |
+
+```sql
+SELECT * FROM availability_in_period('2025-12-01', '2026-01-01') WHERE relation = 'overlaps';
+SELECT * FROM availability_throughout('2025-12-01', '2026-01-01');
+SELECT allen_relation('[2025-01-01,2025-02-01)', '[2025-02-01,2025-03-01)');
+```
+
+Tes [`sql/tests/test_availability.sql`](sql/tests/test_availability.sql) memeriksa ke-13 predikat
+dengan contoh per relasi, lalu secara exhaustive pada semua pasangan dari 27 interval (termasuk
+`infinity`): tepat satu predikat berlaku, semua 13 relasi muncul, `relation(b, a)` adalah invers
+`relation(a, b)`, dan hasilnya konsisten dengan operator range PostgreSQL. Query periode diuji pada
+film sintetis, termasuk batas *closed-open* dan efek `vt_insert`/`vt_delete`.
+
+Pada data riil, ke-13 relasi muncul di antara 6,5 juta pasangan periode film berbeda.
+[`04_queries.sql`](sql/01_availability/04_queries.sql) (`make demo-availability`) berisi 7 contoh:
+timeslice, film per relasi Allen terhadap Desember 2025, film yang tersedia sepanjang Desember lalu
+dihapus, periode tersingkat di 2025, satu pasangan film nyata per relasi, jumlah pasangan per relasi,
+dan riwayat film yang paling sering kembali tayang.
 
 
 ## Rating
