@@ -21,7 +21,7 @@ make test-dml    # tes INSERT/UPDATE/DELETE temporal (data sintetis, di-rollback
 make test        # semua tes (preprocessing + SQL)
 make availability  # pipeline availability: IMDb dump, preprocessing, load
 make test-availability # tes predikat Allen dan query availability (data sintetis, di-rollback)
-make demo-availability # load dan jalankan 7 contoh query availability
+make demo-availability # load dan jalankan 5 contoh query availability
 make load-rating   # load riwayat rating yang sudah disertakan
 make generate-genres # buat pemetaan genre dari IMDb untuk query genre
 make psql        # shell psql interaktif
@@ -243,10 +243,23 @@ film sintetis, termasuk batas *closed-open* dan efek `vt_insert`/`vt_delete`.
 Pada data riil, ke-13 relasi muncul di antara 111,7 juta pasangan periode film berbeda, dari
 `before`/`after` (82,3 juta) sampai `equals` (45.002 pasangan, film yang ditambahkan dan dihapus pada
 hari yang sama).
-[`04_queries.sql`](sql/01_availability/04_queries.sql) (`make demo-availability`) berisi 7 contoh:
-timeslice, film per relasi Allen terhadap Desember 2025, film yang tersedia sepanjang Desember lalu
-dihapus, periode tersingkat di 2025, satu pasangan film nyata per relasi, jumlah pasangan per relasi,
-dan riwayat film yang paling sering kembali tayang.
+
+[`04_queries.sql`](sql/01_availability/04_queries.sql) (`make demo-availability`) berisi 5 query
+yang menguji fungsi-fungsi di atas pada data riil:
+
+1. `availability_on`: film yang tersedia pada 1 Januari 2022 (timeslice).
+2. `availability_in_period`: film yang tersedia pada Januari–Maret 2019, dikelompokkan menurut relasi
+   Allen periode tayangnya terhadap periode itu (jumlah film, rata-rata hari, contoh judul).
+3. `availability_throughout`: film yang tersedia tanpa putus sepanjang 2017–2021.
+4. `allen_relation`: satu pasangan film nyata untuk setiap relasi dari ke-13 relasi Allen (periode yang
+   dimulai pada 2018).
+5. `availability_relations`: film dan sekuelnya (judul `X` dan `X 2`) yang pernah tersedia bersamaan,
+   dengan relasi Allen antarperiode tayang dan jumlah hari keduanya tersedia bersamaan.
+
+Jumlah film per tanggal paling lengkap pada 2017–2020 (sekitar 2.700–2.900 film). Sebelum 2016
+jumlahnya lebih kecil karena situs tidak mencatat tanggal ditambahkan untuk banyak judul lama. Mulai
+2021 jumlahnya juga menurun karena film yang masih tersedia hanya diketahui dari catalog, yang baru
+mencakup bagian `#0-9`.
 
 
 ## Rating
