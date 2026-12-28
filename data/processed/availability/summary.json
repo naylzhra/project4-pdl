@@ -7,17 +7,17 @@
     "archive_files": 319,
     "archive_stints": 20686,
     "archive_streaming_again": 5862,
-    "catalog_files": 3,
-    "catalog_netflix_movies": 88,
-    "catalog_titles": 130,
-    "dropped_not_a_film": 1962,
-    "films": 10689,
-    "matched_to_imdb": 10745,
-    "netflix_titles": 15868,
-    "periods": 14946,
-    "periods_merged_by_coalesce": 44,
-    "periods_still_available": 70,
-    "unmatched": 3161
+    "catalog_files": 60,
+    "catalog_netflix_movies": 5608,
+    "catalog_titles": 5608,
+    "dropped_not_a_film": 1899,
+    "films": 14061,
+    "matched_to_imdb": 14242,
+    "netflix_titles": 20875,
+    "periods": 18734,
+    "periods_merged_by_coalesce": 167,
+    "periods_still_available": 3850,
+    "unmatched": 4734
   },
   "coverage": {
     "archive": {
@@ -1122,17 +1122,199 @@
       }
     },
     "catalog": {
-      "snapshot": "2026-12-19",
+      "snapshot": "2026-12-29",
       "pages": {
-        "all #0-9": {
-          "titles": 130,
+        "movies #0-9": {
+          "titles": 88,
+          "pages": [
+            1
+          ]
+        },
+        "movies A": {
+          "titles": 445,
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "movies B": {
+          "titles": 397,
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "movies C": {
+          "titles": 321,
+          "pages": [
+            1,
+            2,
+            3
+          ]
+        },
+        "movies D": {
+          "titles": 318,
+          "pages": [
+            1,
+            2,
+            3
+          ]
+        },
+        "movies E": {
+          "titles": 132,
           "pages": [
             1,
             2
           ]
         },
-        "movies #0-9": {
-          "titles": 88,
+        "movies F": {
+          "titles": 200,
+          "pages": [
+            1,
+            2
+          ]
+        },
+        "movies G": {
+          "titles": 207,
+          "pages": [
+            1,
+            2
+          ]
+        },
+        "movies H": {
+          "titles": 229,
+          "pages": [
+            1,
+            2
+          ]
+        },
+        "movies I": {
+          "titles": 190,
+          "pages": [
+            1,
+            2
+          ]
+        },
+        "movies J": {
+          "titles": 156,
+          "pages": [
+            1,
+            2
+          ]
+        },
+        "movies K": {
+          "titles": 167,
+          "pages": [
+            1,
+            2
+          ]
+        },
+        "movies L": {
+          "titles": 283,
+          "pages": [
+            1,
+            2,
+            3
+          ]
+        },
+        "movies M": {
+          "titles": 443,
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "movies N": {
+          "titles": 121,
+          "pages": [
+            1,
+            2
+          ]
+        },
+        "movies O": {
+          "titles": 146,
+          "pages": [
+            1,
+            2
+          ]
+        },
+        "movies P": {
+          "titles": 220,
+          "pages": [
+            1,
+            2
+          ]
+        },
+        "movies Q": {
+          "titles": 15,
+          "pages": [
+            1
+          ]
+        },
+        "movies R": {
+          "titles": 264,
+          "pages": [
+            1,
+            2,
+            3
+          ]
+        },
+        "movies S": {
+          "titles": 480,
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "movies T": {
+          "titles": 325,
+          "pages": [
+            1,
+            2,
+            3
+          ]
+        },
+        "movies U": {
+          "titles": 107,
+          "pages": [
+            1
+          ]
+        },
+        "movies V": {
+          "titles": 63,
+          "pages": [
+            1
+          ]
+        },
+        "movies W": {
+          "titles": 225,
+          "pages": [
+            1,
+            2
+          ]
+        },
+        "movies X": {
+          "titles": 4,
+          "pages": [
+            1
+          ]
+        },
+        "movies Y": {
+          "titles": 50,
+          "pages": [
+            1
+          ]
+        },
+        "movies Z": {
+          "titles": 12,
           "pages": [
             1
           ]
@@ -1142,6 +1324,6 @@
   },
   "errors": [],
   "warnings": [
-    "catalog: no pages for A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z"
+    "catalog: several snapshots ['2026-12-19', '2026-12-29']; using the latest, 2026-12-29"
   ]
 }
