@@ -71,7 +71,17 @@ SELECT m.title, r.jumlah_periode,
  ORDER BY r.jumlah_periode DESC, m.title
  LIMIT 5;
 
-SELECT r.period_a, r.period_b, r.relation, lower(r.period_b) - upper(r.period_a) AS jeda_hari
-  FROM availability_relations('tt0112384', 'tt0112384') r
+WITH top AS (
+    SELECT h.movie_id
+      FROM availability_history h
+      JOIN movies m USING (movie_id)
+     GROUP BY h.movie_id, m.title
+     ORDER BY count(*) DESC, m.title
+     LIMIT 1
+)
+SELECT m.title, r.period_a, r.period_b, r.relation, lower(r.period_b) - upper(r.period_a) AS jeda_hari
+  FROM top t
+  JOIN movies m USING (movie_id)
+  CROSS JOIN LATERAL availability_relations(t.movie_id, t.movie_id) r
  WHERE lower(r.period_b) = (SELECT min(h.valid_from) FROM availability_history h
-                             WHERE h.movie_id = 'tt0112384' AND h.valid_from > lower(r.period_a));
+                             WHERE h.movie_id = t.movie_id AND h.valid_from > lower(r.period_a));
