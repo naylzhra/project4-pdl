@@ -25,14 +25,14 @@
       "2022-02-22"
     ]
   ],
-  "films_requested": 10967,
-  "films_rated": 10888,
-  "films_without_rating": 79,
-  "observations": 681242,
-  "periods": 88924,
-  "observations_merged": 592318,
-  "films_with_rating_change": 9234,
+  "films_requested": 14073,
+  "films_rated": 13967,
+  "films_without_rating": 106,
+  "observations": 820584,
+  "periods": 107906,
+  "observations_merged": 712678,
+  "films_with_rating_change": 11956,
   "max_periods_per_film": 34,
-  "current_periods": 10885,
+  "current_periods": 13964,
   "source": "rating_snapshots.csv"
 }

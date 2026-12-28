@@ -182,16 +182,23 @@ Archive dan catalog tidak membedakan film dan serial, sehingga jenis judul diten
 | `summary.json` | statistik per langkah, cakupan bulan/huruf, error & warning |
 
 Hasil saat ini (archive Jan 2014–Des 2026 s.d. 18 Des lengkap, 156 bulan dalam 319 halaman; catalog
-19 Des 2026 baru bagian `#0-9`): 27.821 entri archive + 130 judul catalog → **10.689 film,
-14.946 periode, 70 masih tersedia**, dengan tanggal ditambahkan paling awal 15 Sep 2014. Dibuang:
-1.962 serial/special/bukan film, 3.161 tidak cocok/ambigu di IMDb (sebagian besar serial, siaran
-olahraga, dan klip pendek), 7.130 entri archive yang tanggal tambahnya `Unknown` di situs, 3 entri
-yang formatnya tidak dikenali, dan 2 entri duplikat. Hampir semua tanggal `Unknown` berasal dari
-archive lama (2014: 921, 2015: 3.570, 2016: 1.670, 2017: 524, 2018: 246, 2019 ke atas: 199), sehingga
-riwayat 2014–2016 jauh kurang lengkap dibanding tahun-tahun berikutnya.
+Only Movies 29 Des 2026 lengkap `#0-9` dan A–Z, 60 halaman): 27.821 entri archive + 5.608 judul
+catalog → **14.061 film, 18.734 periode, 3.850 masih tersedia**, dengan tanggal ditambahkan paling
+awal 15 Sep 2014. Dibuang:
 
-Pada huruf `#0-9`, 70 dari 88 judul Only Movies Netflix berhasil dipetakan ke IMDb, tanpa satu pun judul non-film; sisanya
-sebagian besar klip pendek yang memang bukan film panjang di IMDb.
+| Alasan | Archive | Catalog |
+|---|---|---|
+| tanggal tambah `Unknown` di situs | 7.130 | – |
+| serial/special/bukan film | 1.899 | – |
+| tidak cocok di IMDb (sebagian besar serial, siaran olahraga, klip pendek) | 2.876 | 1.572 |
+| ambigu di IMDb, atau tanpa tahun rilis untuk memilih kandidat | 223 | 63 |
+| periode kosong (tanggal hapus ≤ tanggal tambah) | 3 | – |
+| entri duplikat | 2 | – |
+
+Hampir semua tanggal `Unknown` berasal dari archive lama (2014: 921, 2015: 3.570, 2016: 1.670,
+2017: 524, 2018: 246, 2019 ke atas: 199), sehingga riwayat 2014–2016 jauh kurang lengkap dibanding
+tahun-tahun berikutnya. Ada 167 periode yang digabung saat coalesce, termasuk versi bahasa berbeda
+dari film yang sama.
 
 ### Allen's 13 Interval Relationships
 
@@ -240,9 +247,10 @@ dengan contoh per relasi, lalu secara exhaustive pada semua pasangan dari 27 int
 `relation(a, b)`, dan hasilnya konsisten dengan operator range PostgreSQL. Query periode diuji pada
 film sintetis, termasuk batas *closed-open* dan efek `vt_insert`/`vt_delete`.
 
-Pada data riil, ke-13 relasi muncul di antara 111,7 juta pasangan periode film berbeda, dari
-`before`/`after` (82,3 juta) sampai `equals` (45.002 pasangan, film yang ditambahkan dan dihapus pada
-hari yang sama).
+Pada data riil, ke-13 relasi muncul di antara 350,9 juta pasangan periode film berbeda, dari
+`before`/`after` (138,6 juta per arah) sampai `starts`/`started_by` (180.693 per arah). `equals`
+berjumlah 14,9 juta pasangan, sebagian besar karena 3.850 film catalog berbagi periode yang sama
+`[2026-12-29, infinity)`.
 
 [`04_queries.sql`](sql/01_availability/04_queries.sql) (`make demo-availability`) berisi 5 query
 yang menguji fungsi-fungsi di atas pada data riil:
@@ -256,10 +264,12 @@ yang menguji fungsi-fungsi di atas pada data riil:
 5. `availability_relations`: film dan sekuelnya (judul `X` dan `X 2`) yang pernah tersedia bersamaan,
    dengan relasi Allen antarperiode tayang dan jumlah hari keduanya tersedia bersamaan.
 
-Jumlah film per tanggal paling lengkap pada 2017–2020 (sekitar 2.700–2.900 film). Sebelum 2016
+Jumlah film per tanggal paling lengkap pada 2018–2019 (sekitar 2.900 film). Sebelum 2017
 jumlahnya lebih kecil karena situs tidak mencatat tanggal ditambahkan untuk banyak judul lama. Mulai
-2021 jumlahnya juga menurun karena film yang masih tersedia hanya diketahui dari catalog, yang baru
-mencakup bagian `#0-9`.
+2020 jumlahnya terus menurun (1 Jan 2026: 618 film) karena archive hanya memuat judul yang **sudah
+dihapus**. Film yang masih tersedia hanya diketahui dari catalog, yang tidak mencantumkan tanggal
+ditambahkan, sehingga periodenya baru tercatat mulai tanggal snapshot (29 Des 2026: 3.850 film).
+Periode tayang film-film itu sebelum snapshot tidak tercatat.
 
 
 ## Rating
