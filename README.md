@@ -395,25 +395,38 @@ bukan karena Netflix tidak punya daftar Top 10 lengkap.
 
 ## Temporal Integration
 
-Modul anggota 4 mengintegrasikan availability, rating, dan popularity untuk
-analisis tiga tahun (`2024-01-01` sampai `2026-12-25`):
+Integrasi menggabungkan `availability_history`, `rating_history`, dan `popularity_history` melalui
+`movie_id` (IMDb `tconst`) yang sama dengan tabel `movies`. Fungsi ada di
+[`sql/04_integration/03_operations.sql`](sql/04_integration/03_operations.sql); semua periode hasil
+dipotong ke jendela `[from,to)`.
 
-1. Film Netflix dengan rating rendah tetapi sangat populer.
-2. Film terpopuler dengan rating di atas 9.
-3. Film dengan rating tertinggi tetapi tidak pernah masuk Top 10.
-4. Top 5 genre dengan rating rata-rata tertinggi.
-5. Top 5 genre dengan popularity tertinggi.
-6. Film dengan bukti lengkap availability, rating, dan Top 10 (temporal UNION).
-7. Film yang tersedia tetapi tidak sekaligus berating ≥7 dan masuk Top 10
-   (temporal SET DIFFERENCE).
+| Fungsi | Semantik |
+|---|---|
+| `integration_temporal_join(from, to, min_rating=1, max_rank=10)` | temporal JOIN: irisan periode ketika film tersedia, berating ≥ `min_rating`, dan berada di rank ≤ `max_rank`, beserta rating dan rank-nya; periode dengan rating dan rank sama di-coalesce |
+| `integration_temporal_union(from, to)` | temporal UNION: gabungan cakupan ketiga riwayat per film, dipecah pada setiap batas sumber; kolom `sources` mencatat sumber yang berlaku pada periode itu |
+| `integration_set_difference(from, to, min_rating=1, max_rank=10)` | temporal SET DIFFERENCE: periode tersedia dikurangi periode ketika film sekaligus berating ≥ `min_rating` dan masuk rank ≤ `max_rank` |
 
-Query genre memakai pemetaan `movie_genres` dari IMDb `title.basics`.
-Pemetaan dibuat dari data `movies.csv` yang sudah ada:
+### Pemetaan genre
+
+Tabel `movie_genres(movie_id, genre)` dibuat dari kolom `genres` IMDb `title.basics` untuk semua film
+di `movies.csv` ketiga modul. Hasil saat ini: 25.093 baris, **10.919 film, 23 genre**; 48 film tidak
+punya genre di IMDb (`\N`) sehingga tidak masuk pemetaan.
+
+### Query analisis gabungan
+
+[`04_queries.sql`](sql/04_integration/04_queries.sql) menganalisis periode `2024-01-01` sampai
+`2026-12-25`:
+
+1. Film rank 1 yang rating-nya lebih rendah daripada film Top 10 lain pada waktu yang sama (JOIN).
+2. Film yang kembali masuk Top 10 setelah jeda, selama jeda itu tetap tersedia dan berating ≥ 7.
+3. Lonjakan peringkat terbesar pada dua periode Top 10 berurutan, selama film tersedia dan berating.
+4. Genre dominan Top 10 pada setiap kuartal, beserta rata-rata rating tertimbang durasi.
+5. Genre dengan rating tertinggi tetapi proporsi waktu Top 10 terendah selama tersedia.
+6. Film dengan bukti lengkap availability, rating, dan Top 10 (UNION).
+7. Film yang tersedia di luar periode berating ≥ 7 dan masuk Top 10 (SET DIFFERENCE).
 
 ```bash
-make generate-genres
-make demo-integration
+make generate-genres     # buat ulang pemetaan genre dari movies.csv ketiga modul
+make test-integration    # tes JOIN, UNION, SET DIFFERENCE (fixture sintetis, rollback)
+make demo-integration    # load ketiga dataset dan pemetaan genre, lalu jalankan 7 query
 ```
-
-`make demo-integration` memuat ketiga dataset dan pemetaan genre, lalu
-menjalankan tujuh query integrasi pada [04_queries.sql](sql/04_integration/04_queries.sql).

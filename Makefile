@@ -12,7 +12,7 @@ RATING_TO ?= 2026-12-24
 
 .PHONY: up down reset psql setup schema test-dml test test-integration \
         imdb-data availability preprocess-availability load-availability test-preprocess-availability \
-        test-availability demo-availability archive-pages \
+        test-availability demo-availability \
         popularity-data popularity preprocess-popularity load-popularity test-preprocess-popularity \
         test-popularity demo-popularity \
         rating-data rating preprocess-rating load-rating test-preprocess-rating test-rating \
