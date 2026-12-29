@@ -2,8 +2,8 @@
 SELECT m.title, h.rating, h.valid_from, h.valid_to
   FROM rating_history h
   JOIN movies m USING (movie_id)
- WHERE m.title = 'Sew Torn'
-   AND h.valid_period @> DATE '2025-06-15';
+ WHERE m.title = 'Barbie'
+   AND h.valid_period @> DATE '2025-09-15';
 
 \echo '2. Top 10 rating sepanjang 2025 (rata-rata tertimbang durasi)'
 WITH potongan AS (
