@@ -1,11 +1,11 @@
-\echo '1. Rating sebuah film pada tanggal tertentu (timeslice)'
+-- Q1: Berapa rating film Barbie pada 15 September 2025? (timeslice)
 SELECT m.title, h.rating, h.valid_from, h.valid_to
   FROM rating_history h
   JOIN movies m USING (movie_id)
  WHERE m.title = 'Barbie'
    AND h.valid_period @> DATE '2025-09-15';
 
-\echo '2. Top 10 rating sepanjang 2025 (rata-rata tertimbang durasi)'
+-- Q2: Apa saja 10 film dengan rata-rata rating tertinggi sepanjang 2025? (rata-rata tertimbang durasi)
 WITH potongan AS (
     SELECT movie_id, rating,
            valid_period * daterange('2025-01-01', '2026-01-01') AS p
@@ -21,7 +21,7 @@ HAVING sum(upper(p) - lower(p)) = 365
  ORDER BY rata_rata DESC, m.title
  LIMIT 10;
 
-\echo '3. Perubahan rating terbesar dari 2018 ke 2026'
+-- Q3: Film apa yang ratingnya paling banyak berubah dari 2018 ke 2026? (join dua timeslice)
 SELECT m.title,
        awal.rating                 AS rating_2018,
        akhir.rating                AS rating_2026,
@@ -34,7 +34,7 @@ SELECT m.title,
  ORDER BY abs(akhir.rating - awal.rating) DESC, m.title
  LIMIT 10;
 
-\echo '4. Film yang paling lama bertahan di rating >= 8 (COALESCE)'
+-- Q4: Film apa yang paling lama bertahan pada rating minimal 8 sejak Juli 2022? (coalesce)
 SELECT m.title, r.valid_from, r.valid_to,
        r.valid_to - r.valid_from AS lama_hari,
        (SELECT count(*)
@@ -46,7 +46,7 @@ SELECT m.title, r.valid_from, r.valid_to,
  ORDER BY lama_hari DESC, baris_digabung DESC, m.title
  LIMIT 10;
 
-\echo '5. Rata-rata rating semua film per tahun (timeslice tiap 15 Desember)'
+-- Q5: Berapa rata-rata rating semua film pada 15 Desember setiap tahun? (timeslice)
 SELECT t::date                  AS tanggal,
        count(*)                 AS jumlah_film,
        round(avg(h.rating), 2)  AS rata_rata
