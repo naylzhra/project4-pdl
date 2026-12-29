@@ -1,4 +1,3 @@
--- Deterministic fixture; no data loss even when run after loading real data.
 BEGIN;
 DELETE FROM popularity_history;
 INSERT INTO movies (movie_id, title, release_year)
@@ -13,7 +12,6 @@ INSERT INTO popularity_history (movie_id, rank, valid_from, valid_to) VALUES
 
 DO $$
 BEGIN
-    -- Selection clips both ends and removes ranks outside the predicate.
     IF (SELECT count(*) FROM popularity_selection('2025-01-09','2025-01-16',2)) <> 2
        OR NOT EXISTS (
            SELECT 1 FROM popularity_selection('2025-01-09','2025-01-16',2)
@@ -27,8 +25,6 @@ BEGIN
        ) THEN RAISE EXCEPTION 'FAIL: selection'; END IF;
     RAISE NOTICE 'PASS: selection';
 
-    -- Projection merges the first two periods after rank is removed, but
-    -- must retain the gap Jan 20–27.
     IF (SELECT count(*) FROM popularity_projection('2025-01-06','2025-02-03')
         WHERE movie_id='tt99999991') <> 2
        OR NOT EXISTS (
@@ -41,7 +37,6 @@ BEGIN
        ) THEN RAISE EXCEPTION 'FAIL: projection'; END IF;
     RAISE NOTICE 'PASS: projection';
 
-    -- Half-open endpoint semantics (13 Jan is the new rank, not old).
     IF (SELECT rank FROM popularity_timeslice('2025-01-13')
         WHERE movie_id='tt99999991') IS DISTINCT FROM 3
        OR EXISTS (SELECT 1 FROM popularity_timeslice('2025-01-20'))
@@ -50,7 +45,6 @@ BEGIN
        THEN RAISE EXCEPTION 'FAIL: timeslice'; END IF;
     RAISE NOTICE 'PASS: timeslice';
 
-    -- 4 days in #1, 7 in #3, 3 in #2 (14 total, weighted rank 2.21).
     IF NOT EXISTS (
         SELECT 1 FROM popularity_top_period('2025-01-09','2025-01-30')
         WHERE movie_id='tt99999991' AND best_rank=1 AND days_at_number_one=4

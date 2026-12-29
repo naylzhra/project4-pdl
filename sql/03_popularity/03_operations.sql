@@ -1,5 +1,3 @@
--- Selection: retain tuples with rank <= p_max_rank and intersect validity
--- with the requested half-open interval. No surviving tuple is extended.
 CREATE OR REPLACE FUNCTION popularity_selection(
     p_from DATE, p_to DATE, p_max_rank INTEGER DEFAULT 10
 )
@@ -23,9 +21,6 @@ BEGIN
 END;
 $$;
 
--- Temporal projection: drop rank, keep membership + valid time.
--- range_agg builds a multirange, merging adjacent/overlapping periods for
--- the same movie. Unnest returns each maximal connected membership period.
 CREATE OR REPLACE FUNCTION popularity_projection(
     p_from DATE, p_to DATE, p_max_rank INTEGER DEFAULT 10
 )
@@ -40,8 +35,6 @@ LANGUAGE sql STABLE AS $$
     CROSS JOIN LATERAL unnest(g.periods) AS r(period)
 $$;
 
--- Timeslice: conventional (non-temporal) relation of movie_id and rank
--- for a single point in valid time. It is not a daily Netflix chart.
 CREATE OR REPLACE FUNCTION popularity_timeslice(p_at DATE)
 RETURNS TABLE (movie_id TEXT, rank SMALLINT)
 LANGUAGE sql STABLE AS $$
@@ -50,8 +43,6 @@ LANGUAGE sql STABLE AS $$
     WHERE h.valid_period @> p_at
 $$;
 
--- Popularity comparison across a finite interval. Duration-weighted average
--- rank avoids bias when same-rank weeks were stored as coalesced intervals.
 CREATE OR REPLACE FUNCTION popularity_top_period(p_from DATE, p_to DATE)
 RETURNS TABLE (
     movie_id TEXT, best_rank SMALLINT, days_at_number_one BIGINT,

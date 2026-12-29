@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""Convert official Netflix country Top 10 weekly film observations to valid-time tuples.
-
-Standard library only. Week is the Sunday ending an observed Monday-Sunday week.
-Scope is US Films (same country as availability). No synthetic historical ranks.
-"""
 from __future__ import annotations
 
 import argparse

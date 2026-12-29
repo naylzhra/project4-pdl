@@ -1,4 +1,3 @@
--- Run after setup/schema (paths are inside the project's Docker container).
 BEGIN;
 CREATE TEMP TABLE stg_pop_movies (
     movie_id TEXT, title TEXT, release_year SMALLINT, netflix_id BIGINT
@@ -25,12 +24,10 @@ BEGIN
 END;
 $$;
 
--- Preserve identities and metadata already supplied by availability/rating.
 INSERT INTO movies (movie_id, title, release_year, netflix_id)
 SELECT movie_id, title, release_year, netflix_id FROM stg_pop_movies
 ON CONFLICT (movie_id) DO NOTHING;
 
--- Replacement is limited to popularity_history; availability/rating are untouched.
 DELETE FROM popularity_history;
 INSERT INTO popularity_history (movie_id, rank, valid_from, valid_to)
 SELECT movie_id, rank, valid_from, valid_to FROM stg_popularity;

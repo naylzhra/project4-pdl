@@ -1,32 +1,29 @@
--- Real-data demo; requires make load-popularity.
--- Q1: Top 10 membership at an arbitrary date (timeslice).
+-- Q1: Film apa saja yang berada dalam Top 10 pada 15 Januari 2025? (timeslice)
 SELECT m.title, s.rank
 FROM popularity_timeslice('2025-01-15') s
 JOIN movies m USING (movie_id)
 ORDER BY s.rank;
 
--- Q2: Selection of top-three tuples in January 2025, clipped to the window.
+-- Q2: Film apa saja yang menempati tiga peringkat teratas selama Januari 2025? (temporal selection)
 SELECT m.title, s.rank, s.valid_from, s.valid_to
 FROM popularity_selection('2025-01-01', '2025-02-01', 3) s
 JOIN movies m USING (movie_id)
 ORDER BY s.valid_from, s.rank;
 
--- Q3: Projection (movie, valid time) in January; rank changes no longer
--- split consecutive membership. Missing/non-qualifying weeks stay gaps.
+-- Q3: Pada periode kapan saja suatu film berada dalam Top 10 selama Januari 2025? (projection)
 SELECT m.title, p.valid_from, p.valid_to
 FROM popularity_projection('2025-01-01', '2025-02-01') p
 JOIN movies m USING (movie_id)
 ORDER BY m.title, p.valid_from;
 
--- Q4: Top movies over a month, sorted by days at #1, then total days in
--- Top 10, then average rank. Dates represent weekly observation coverage.
+-- Q4: Film apa yang paling populer selama Januari 2025? 
 SELECT m.title, p.best_rank, p.days_at_number_one, p.days_in_top10, p.average_rank
 FROM popularity_top_period('2025-01-01', '2025-02-01') p
 JOIN movies m USING (movie_id)
 ORDER BY p.days_at_number_one DESC, p.days_in_top10 DESC, p.average_rank, m.title
 LIMIT 10;
 
--- Q5: Trajectory of the film at rank 1 on the reference date.
+-- Q5: Bagaimana riwayat popularitas film yang menempati peringkat pertama pada 15 Januari 2025? (trajectory)
 WITH winner AS (
     SELECT movie_id FROM popularity_timeslice('2025-01-15') WHERE rank = 1
 )
