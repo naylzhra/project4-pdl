@@ -49,7 +49,6 @@ def read_rows(path, delimiter="\t"):
 
 
 def load_observations(path, first, last):
-    """Validate complete weekly charts before title mapping; keep exact rank."""
     by_week_rank = {}
     duplicates = 0
     for row in read_rows(path, "," if path.suffix == ".csv" else "\t"):
@@ -91,7 +90,6 @@ def load_observations(path, first, last):
 
 
 def find_candidates(observations, basics):
-    """Scan IMDb once; keep candidates for Netflix labels only."""
     first_year = {}
     for obs in observations:
         k = normalize(obs.title)
@@ -128,14 +126,12 @@ def match_title(title, candidates, votes):
     ranked = sorted(films, key=lambda f: (-votes.get(f.movie_id, 0), f.movie_id))
     best, second = ranked[:2]
     top = votes.get(best.movie_id, 0)
-    # Same 10x dominance heuristic as the availability pipeline; not proof of identity.
     if top >= 100 and top >= 10 * max(1, votes.get(second.movie_id, 0)):
         return best, "vote_dominance_heuristic", len(films)
     return None, "ambiguous_imdb_title", len(films)
 
 
 def coalesce(rows):
-    """Merge only adjacent equal-rank intervals; preserve rank changes and gaps."""
     merged = []
     for movie_id, rank, start, end in sorted(rows, key=lambda r: (r[0], r[2], r[1])):
         if merged and merged[-1][0] == movie_id:

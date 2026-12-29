@@ -23,7 +23,7 @@ JOIN movies m USING (movie_id)
 ORDER BY p.days_at_number_one DESC, p.days_in_top10 DESC, p.average_rank, m.title
 LIMIT 10;
 
--- Q5: Bagaimana riwayat popularitas film yang menempati peringkat pertama pada 15 Januari 2025? (trajectory)
+-- Q5: Bagaimana riwayat popularitas film yang menempati peringkat pertama pada 15 Januari 2025? (timeslice dengan pencarian riwayat temporal)
 WITH winner AS (
     SELECT movie_id FROM popularity_timeslice('2025-01-15') WHERE rank = 1
 )
