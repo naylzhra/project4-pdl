@@ -32,15 +32,6 @@ BEGIN
              WHERE movie_id = p_movie_id AND valid_period @> p_date);
 END $$;
 
-
--- Temporal COALESCE: merge value-equivalent tuples whose periods overlap or are adjacent.
--- p_source is any table or view with movie_id, rating, valid_from and valid_to. Different
--- ratings and periods separated by a gap stay separate; the source is not modified.
---
--- 1. reach:     the latest valid_to among all earlier tuples of the same film and rating
--- 2. is_start:  a tuple starting after that reach begins a new island
--- 3. island:    running count of starts numbers the islands
--- 4. each island becomes one tuple [min(valid_from), max(valid_to))
 CREATE OR REPLACE FUNCTION rating_coalesce(p_source regclass)
 RETURNS TABLE (movie_id TEXT, rating NUMERIC, valid_from DATE, valid_to DATE)
 LANGUAGE plpgsql STABLE AS $$
@@ -65,10 +56,6 @@ BEGIN
          ORDER BY 1, 3$q$, p_source);
 END $$;
 
-
--- Maximal periods within [p_from, p_to) during which a film was rated at least p_min.
--- Dropping the rating column makes neighbouring tuples (7.0 then 7.2) value-equivalent,
--- so the projection has to be coalesced again before durations are meaningful.
 CREATE OR REPLACE FUNCTION rating_at_least(p_min NUMERIC, p_from DATE, p_to DATE)
 RETURNS TABLE (movie_id TEXT, valid_from DATE, valid_to DATE)
 LANGUAGE sql STABLE AS $$
