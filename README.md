@@ -432,7 +432,7 @@ dipotong ke jendela `[from,to)`.
 ### Pemetaan genre
 
 Tabel `movie_genres(movie_id, genre)` dibuat dari kolom `genres` IMDb `title.basics` untuk semua film
-di `movies.csv` ketiga modul. Hasil saat ini: 25.093 baris, **10.919 film, 23 genre**; 48 film tidak
+di `movies.csv` ketiga modul. Hasil saat ini: 32.217 baris, **14.017 film, 26 genre**; 56 film tidak
 punya genre di IMDb (`\N`) sehingga tidak masuk pemetaan.
 
 ### Query analisis gabungan
