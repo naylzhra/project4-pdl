@@ -1,6 +1,3 @@
--- Contoh query rating_history. Jalankan setelah 02_load.sql dan 03_operations.sql.
--- Interval [valid_from, valid_to): valid_to eksklusif, 'infinity' = rating terkini.
-
 \echo '1. Rating sebuah film pada tanggal tertentu (timeslice)'
 SELECT m.title, h.rating, h.valid_from, h.valid_to
   FROM rating_history h
@@ -9,8 +6,6 @@ SELECT m.title, h.rating, h.valid_from, h.valid_to
    AND h.valid_period @> DATE '2025-06-15';
 
 \echo '2. Top 10 rating sepanjang 2025 (rata-rata tertimbang durasi)'
--- Periode dipotong ke tahun 2025; bobotnya jumlah hari rating itu berlaku.
--- Hanya film yang rating-nya diketahui selama 365 hari penuh.
 WITH potongan AS (
     SELECT movie_id, rating,
            valid_period * daterange('2025-01-01', '2026-01-01') AS p
@@ -27,7 +22,6 @@ HAVING sum(upper(p) - lower(p)) = 365
  LIMIT 10;
 
 \echo '3. Perubahan rating terbesar dari 2018 ke 2026'
--- Dua timeslice digabung; hanya film yang punya rating pada kedua tanggal.
 SELECT m.title,
        awal.rating                 AS rating_2018,
        akhir.rating                AS rating_2026,
@@ -41,10 +35,6 @@ SELECT m.title,
  LIMIT 10;
 
 \echo '4. Film yang paling lama bertahan di rating >= 8 (COALESCE)'
--- rating_at_least menggabungkan periode bersambung, mis. 8.0 lalu 8.1.
--- Dimulai Juli 2022 karena sebelumnya ada periode tanpa data.
--- Banyak film bertahan selama seluruh rentang; yang seri diurutkan menurut
--- jumlah baris rating_history yang digabung menjadi satu periode.
 SELECT m.title, r.valid_from, r.valid_to,
        r.valid_to - r.valid_from AS lama_hari,
        (SELECT count(*)
@@ -57,7 +47,6 @@ SELECT m.title, r.valid_from, r.valid_to,
  LIMIT 10;
 
 \echo '5. Rata-rata rating semua film per tahun (timeslice tiap 15 Desember)'
--- Jumlah film berbeda tiap tahun, jadi rata-rata ini bukan tren film yang sama.
 SELECT t::date                  AS tanggal,
        count(*)                 AS jumlah_film,
        round(avg(h.rating), 2)  AS rata_rata
