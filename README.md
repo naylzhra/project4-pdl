@@ -337,8 +337,8 @@ Periode tanpa data untuk semua film: 8 Okt 2018–2 Apr 2020, 12–16 Jul 2020, 
 | `data/processed/rating/rejected.csv` | film tanpa rating di semua snapshot |
 | `data/processed/rating/summary.json` | statistik dan periode tanpa data |
 
-Hasil saat ini: 65 snapshot, 681.242 observasi → **10.888 film, 88.924 periode**; 9.234 film pernah
-berubah rating, dan 79 film tidak punya rating di snapshot mana pun.
+Hasil saat ini: 65 snapshot, 820.584 observasi → **13.967 film, 107.906 periode**; 11.956 film pernah
+berubah rating, dan 106 film tidak punya rating di snapshot mana pun.
 
 ### Operasi
 
